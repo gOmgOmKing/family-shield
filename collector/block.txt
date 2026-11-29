@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-11-28 19:55 (한국 시간)
+# 만든 시각: 2026-11-29 19:58 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 858
+# 개수: 882
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -60,6 +60,7 @@ slotistes.co.kr
 sportstotosite.net
 top1totosite.com
 toto-site-build.com
+toto-site.org
 totomeoktwiblog.com
 totosite-ko.com
 totosite-kr.org
@@ -154,6 +155,7 @@ xn--2i0b75tqwf9tap20a7jqnhg.com
 xn--2i0bx5chxq3zeulfhxaq6n.com
 xn--2i0bx5chxq3zeulfqsge1y.com
 xn--2i0bx5chxqdtiowb18as70d.com
+xn--2i0bz5t2wf9tam6bp5t74s.com
 xn--2j1b19p81ihlc67rbyau1l.com
 xn--2j1b19pn2d3pbp2p7xgf5k.com
 xn--2j1b19pn2dda354flmbd81b.com
@@ -206,6 +208,7 @@ xn--3v0bp9vnwdu7i.com
 xn--4-dx2fg8jv3h.com
 xn--5-dx2fg8jv3h.com
 xn--6i0bp5c08bv2qk6f57ftoh.com
+xn--7-3x5ew15b1wetxbe2q71h.com
 xn--739a882antdda354flmb.com
 xn--739av1ghxmdtiowb18a.com
 xn--77-w81j.com
@@ -239,6 +242,7 @@ xn--9g4bom11h8re7xi9ri.net
 xn--9g4bom57ao7m74oglc.net
 xn--9g4bom59hn0d7vgovl.com
 xn--9g4bom60a10f9wdj1c743a.net
+xn--9g4bom60an6h8zbkwd743a.com
 xn--9g4bom60av7edyae3lcpbk27b.com
 xn--9g4bom60av7edyae3lcpbk27b.net
 xn--9g4bom60aw9p6nkhjdegz8c.com
@@ -276,6 +280,7 @@ xn--9i1b14lo4bo0n.com
 xn--9i1bk3bv0hp0h9ya36rejf75z.com
 xn--9i1bo7b62g37scsk.site
 xn--9i1bo7bw8q9tap20a6xab93c.com
+xn--9i1bo7bw9r3jbp2p6xab0r.com
 xn--9i2b90hgydf0f.com
 xn--9i2b90htrip2o.com
 xn--9k3ba963a9tap20a7jq.com
@@ -307,6 +312,7 @@ xn--9m1bs1pk4a51e80lpoah56d.com
 xn--9m1bs1pk4a51e80lpoah56d.net
 xn--9m1bs1pk4ao7ed3kqxt.com
 xn--9m1bs1pk4ao7ed3kqxt.net
+xn--9m1bs1pk4ar3gt0brvlird7yl.com
 xn--9m1bs1pk4ar7e82kvxt.com
 xn--9m1bs1pk4ar7e82kvxt.net
 xn--9m1bs1pk4ar7e9ya08vild7w3a.com
@@ -355,6 +361,7 @@ xn--bb0bn31an7c9tap20a7jq.net
 xn--bb0bn31ap8hxd.net
 xn--bb0bn31aqtdv3h.com
 xn--bb0bw4m8vgo5i.com
+xn--bb0bw4monk9tas4rqvd71z8hc.net
 xn--bk1ba128h9tap20a7jq.com
 xn--bk1ba26dv7rx6c0wij0mu4x.com
 xn--bk1ba26dv7rx6c0wij0mu4x.net
@@ -408,6 +415,8 @@ xn--h49aq82allt.com
 xn--h49ar5h12yuje7xl.com
 xn--h49au41abqai7k9yan04a7ms.com
 xn--hc0b180a3ji0nl.com
+xn--hj2bw0h7tj.com
+xn--hj2bw0h7tj.net
 xn--hk3bkdx9b.com
 xn--hk3bkdx9bs3g83l.com
 xn--hk3bq2ae2d9tap20a7jq.com
@@ -503,6 +512,7 @@ xn--hy1b84gp0c31g8vkfvouyd.com
 xn--hy1b84gp0chr7a8tc.com
 xn--hy1bk0eixe35f7mh3wd.com
 xn--hy1bk0eixeh2m.com
+xn--hy1br1u9oa38ac2r7zqfmc.com
 xn--hy1br1u9oa51v74n67b.com
 xn--hy1br1u9oa51v74n67b.net
 xn--hy1br2mo8du7id3p.com
@@ -535,6 +545,8 @@ xn--kmarket-hv53a97b8x4b751a.com
 xn--l32b36bt5l42e.com
 xn--l32b36bt5lgqm.com
 xn--lck-r28oa.com
+xn--li5bi6be0na.com
+xn--li5bi6be0na.net
 xn--lk3b4c598a.com
 xn--lpl-r28oa.com
 xn--ly1bq3iba961elvh8tc.com
@@ -551,6 +563,7 @@ xn--metamall-zf85a89zo24c.com
 xn--mi3b67f9o38a81k5zd71zd1c.com
 xn--mk1bo0zgsfvsgxtda.com
 xn--mk1br1l4wseqca16k.com
+xn--mp2b70q.city
 xn--mp2b70q15d49n.com
 xn--mp2b70q50d1nj.com
 xn--mp2b70q50dgro.com
@@ -582,6 +595,7 @@ xn--o80b12ezzcv91a8lf.site
 xn--o80b24lfrh2go78an6g.net
 xn--o80b27i1vpn9b81il8c.com
 xn--o80b27imm44d698anog.com
+xn--o80b299a0ubd5b8vk.net
 xn--o80b32rpoe75ab2rt7a1ysvkj.com
 xn--o80b41ai41cuje7te.com
 xn--o80b41u38czm820at7a1ys.net
@@ -607,6 +621,8 @@ xn--o80bl47baa331d.com
 xn--o80bl47bgkd5xd.com
 xn--o80bl47bgkd9rf.net
 xn--o80bl8j77m6hbb6en0jrnm.com
+xn--o80bl8jo9mhnd8rh.com
+xn--o80bl8jo9mhnd8rh.net
 xn--o80bl8joqohhc81in8c.com
 xn--o80bl8jqzizie96fn5h.net
 xn--o80bm3sk8ar3y8vf.com
@@ -661,6 +677,7 @@ xn--o80by81a7xa14lc5bt7a69lj7c.net
 xn--o80by81ae3a08m61ap2n64bb0p.com
 xn--o80by81ae3a08m61ap2n64bb0p.net
 xn--o80by81ae3a08m61ap2n64bkxj.com
+xn--o80by81ae3az1f13es7a32n6lc.com
 xn--o80by81agsfmwa85osrh.net
 xn--o80byyn8q08o8qfjtaw0u.net
 xn--o80bz44a33eu7e8pk.com
@@ -669,6 +686,7 @@ xn--o80bz50a7jb12ib8c6xg4yccyq.net
 xn--o80bz50a7ugu3ejwgt8a.com
 xn--o80bz50a9oa38a85mkpcevb69mxpdc4s.com
 xn--o80bz50a9oa38a85mkpcevb69mxpdc4s.net
+xn--o80bz89am1cu6f.net
 xn--ob0b542b6eu5i9tcmusuri.com
 xn--ob0ba202johi.com
 xn--ob0bn21atlgznc.com
@@ -697,6 +715,7 @@ xn--oi2by2hl1ks2i.com
 xn--oi2by2hnwespgc4c.com
 xn--ok0b06q0obky3c.com
 xn--ok0b408ae3ad3fba918b75i.org
+xn--ok0bj0is2dlya60a.com
 xn--ok0bm0vglffrfba02il5f.com
 xn--ok0bm0vglfjmggg89f.com
 xn--ok0bm0vglfjmggg89f.net
@@ -707,6 +726,8 @@ xn--om2bi2xp2aw7ya563c.com
 xn--om2bk9f72j.net
 xn--om2bk9fn0e0vfb3d.com
 xn--om2bk9fr1j6jbd30b.com
+xn--om2bo3xh0ia.com
+xn--om2bo3xh0ia.net
 xn--om2bo5n9oao1moxbjwd743azjc.com
 xn--om2bo5n9oao1moxbjwd743azjc.net
 xn--or3bo5d9o3n820a7zq.com
@@ -730,10 +751,12 @@ xn--pk3bl5o9ip99aa.com
 xn--pk3bl5o9ip99aa.net
 xn--pk3bm5ge3ad3f9om1k7zj.com
 xn--pq1bx0hprza254b.com
+xn--qn1b018a9rheif.com
 xn--qn1b520aulc92bg58a.com
 xn--qn1bt49a2wdc3l.com
 xn--qn1by9fc9fk2ysvbgwc.com
 xn--sc-cv4jswp20a7jq.com
+xn--sh1bw4qi7gtkna.com
 xn--sk4bt1gb6la.com
 xn--sm2b48fe1jwvdz8o.com
 xn--sm2bt1xixco4ka01u.com
@@ -757,6 +780,7 @@ xn--tl3b69e9o51v79hv1g.com
 xn--tl3b69e9o51v79hv1g.net
 xn--tl3b69e9o51vdilwhd.net
 xn--tl3b69e9on9ortcdzvxwc.com
+xn--tl3b69e9or5jcsf7rt.net
 xn--tl3b69eg9u.com
 xn--tl3b69eg9unlb.com
 xn--tl3b69etuel7r5va.com
