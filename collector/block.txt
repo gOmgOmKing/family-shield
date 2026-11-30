@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-11-29 19:58 (한국 시간)
+# 만든 시각: 2026-11-30 20:18 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 882
+# 개수: 890
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -195,6 +195,7 @@ xn--2z2b3kz06aflja.com
 xn--3-dx2fg8jv3h.com
 xn--337-2l9m48gs6w.com
 xn--365-jl1nr1vgwhupk.com
+xn--365-vo7mt9d54guwwn1y.com
 xn--365api-2k9y.com
 xn--369au00b9oan7ec0j75r.com
 xn--392bl5av0g8kz8ce2q71h.com
@@ -281,6 +282,7 @@ xn--9i1bk3bv0hp0h9ya36rejf75z.com
 xn--9i1bo7b62g37scsk.site
 xn--9i1bo7bw8q9tap20a6xab93c.com
 xn--9i1bo7bw9r3jbp2p6xab0r.com
+xn--9i1bpl86bo08bgro.com
 xn--9i2b90hgydf0f.com
 xn--9i2b90htrip2o.com
 xn--9k3ba963a9tap20a7jq.com
@@ -332,6 +334,7 @@ xn--9m1bw7ncqai7k9yacte60b75u.net
 xn--9r2b17bi1i3nb36jlnd7xkrmk.com
 xn--9t4b11d99at9o8pg.com
 xn--9t4b11xitaa79nif.com
+xn--9t4b17eb2igmf60b.shop
 xn--9t4bp8dm9ma17q.com
 xn--9w3bo1c9oo9i7rdk1c4tqdtj.com
 xn--9y2b23k9oa51v7tja141d.com
@@ -362,6 +365,8 @@ xn--bb0bn31ap8hxd.net
 xn--bb0bn31aqtdv3h.com
 xn--bb0bw4m8vgo5i.com
 xn--bb0bw4monk9tas4rqvd71z8hc.net
+xn--bj0bv9dgti3sj5mhkncfvbg2t.com
+xn--bj0bv9dgtit9pcwcn0j.com
 xn--bk1ba128h9tap20a7jq.com
 xn--bk1ba26dv7rx6c0wij0mu4x.com
 xn--bk1ba26dv7rx6c0wij0mu4x.net
@@ -419,6 +424,7 @@ xn--hj2bw0h7tj.com
 xn--hj2bw0h7tj.net
 xn--hk3bkdx9b.com
 xn--hk3bkdx9bs3g83l.com
+xn--hk3bq2a660ba.site
 xn--hk3bq2ae2d9tap20a7jq.com
 xn--hk3bq2ae2d9tap20a7jq.net
 xn--hq1b05ipoa82s8sg1ucw07ajla.com
@@ -760,6 +766,7 @@ xn--sh1bw4qi7gtkna.com
 xn--sk4bt1gb6la.com
 xn--sm2b48fe1jwvdz8o.com
 xn--sm2bt1xixco4ka01u.com
+xn--sr3bw9djuta.com
 xn--t60bu01a9oa51v61jthai4q.com
 xn--tl3b06i91btw4a.com
 xn--tl3b06ih6bp4m.com
@@ -834,6 +841,7 @@ xn--tl3bs6e28gmwicme.com
 xn--tl3bs6e28gxll6kb.com
 xn--tl3bs6efybn2gd2ao80cike.com
 xn--tl3bsex5wqwe.com
+xn--tl3bsy143c.com
 xn--tl3bt2a78c9tap20a7jq.com
 xn--tl3bu2g4xan2jr1bu11b.com
 xn--tl3bu2g7wg03k.com
