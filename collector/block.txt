@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-11-30 20:18 (한국 시간)
+# 만든 시각: 2026-12-01 21:21 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 890
+# 개수: 900
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -71,6 +71,7 @@ totositetalk.com
 totositetop.com
 totositeweb.com
 totositez.net
+xn--1xbet-fh5v98ag18a72w.com
 xn--2-dx2fg8jv3h.com
 xn--220b18fuvj3idu5fqsgsox.com
 xn--220b21dv7dovnuueqsg6pu.com
@@ -156,6 +157,7 @@ xn--2i0bx5chxq3zeulfhxaq6n.com
 xn--2i0bx5chxq3zeulfqsge1y.com
 xn--2i0bx5chxqdtiowb18as70d.com
 xn--2i0bz5t2wf9tam6bp5t74s.com
+xn--2i0bz5t2wf9tam6bp5t74s.net
 xn--2j1b19p81ihlc67rbyau1l.com
 xn--2j1b19pn2d3pbp2p7xgf5k.com
 xn--2j1b19pn2dda354flmbd81b.com
@@ -210,6 +212,7 @@ xn--4-dx2fg8jv3h.com
 xn--5-dx2fg8jv3h.com
 xn--6i0bp5c08bv2qk6f57ftoh.com
 xn--7-3x5ew15b1wetxbe2q71h.com
+xn--739a882antd3pbp2p7xg.net
 xn--739a882antdda354flmb.com
 xn--739av1ghxmdtiowb18a.com
 xn--77-w81j.com
@@ -269,6 +272,7 @@ xn--9g4bomm4kupc78u.com
 xn--9g4bomm4kupc78utsd.com
 xn--9g4bomo6ah2fba198b7yw.com
 xn--9g4bomp1hpse7ur1nd.com
+xn--9g4bomp1hvva98bizd743a.net
 xn--9g4bomq6nwza796a2qb.net
 xn--9g4bomr9au5m7xkhre.com
 xn--9g4bomt9h30d70n90d7sc.com
@@ -334,7 +338,9 @@ xn--9m1bw7ncqai7k9yacte60b75u.net
 xn--9r2b17bi1i3nb36jlnd7xkrmk.com
 xn--9t4b11d99at9o8pg.com
 xn--9t4b11xitaa79nif.com
+xn--9t4b17eb2igmf60b.com
 xn--9t4b17eb2igmf60b.shop
+xn--9t4b17eb2igmf60b.site
 xn--9t4bp8dm9ma17q.com
 xn--9w3bo1c9oo9i7rdk1c4tqdtj.com
 xn--9y2b23k9oa51v7tja141d.com
@@ -721,6 +727,7 @@ xn--oi2by2hl1ks2i.com
 xn--oi2by2hnwespgc4c.com
 xn--ok0b06q0obky3c.com
 xn--ok0b408ae3ad3fba918b75i.org
+xn--ok0b89o1wdi1mf9jfoa.org
 xn--ok0bj0is2dlya60a.com
 xn--ok0bm0vglffrfba02il5f.com
 xn--ok0bm0vglfjmggg89f.com
@@ -786,6 +793,7 @@ xn--tl3b69e9o38a95f62al6nwtbz49b.com
 xn--tl3b69e9o51v79hv1g.com
 xn--tl3b69e9o51v79hv1g.net
 xn--tl3b69e9o51vdilwhd.net
+xn--tl3b69e9o78kwve7nu.net
 xn--tl3b69e9on9ortcdzvxwc.com
 xn--tl3b69e9or5jcsf7rt.net
 xn--tl3b69eg9u.com
@@ -893,4 +901,6 @@ xn--zbet-e94r15a126a75u.com
 xn--zf4b8ctx51v75jhre.net
 xn--zf4bu70ahtaa.com
 xn--zxc-d24nl1an04a7ms.com
+xn--zxc-jl1n37qnom.net
+xn--zxc-jl1ns0o93a126a75u.com
 xn--zxcbet-go5z93bu89a7oz.com
