@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-07 03:42 (한국 시간)
+# 만든 시각: 2026-12-08 08:48 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1060
+# 개수: 1071
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -24,6 +24,7 @@ cantiktotosite.com
 casino-sites-korea.co.kr
 casinogames.co.kr
 cubetour.co.kr
+flokitotosite.com
 ihcasino.co.kr
 jeparatotosite.com
 kingdomtoto-site.com
@@ -175,8 +176,10 @@ xn--299as4k92ff3c9tg7zlplkc2m.net
 xn--299as4kwa031dcya000ajtlu4x.com
 xn--299as4kwa031dcya000ajtlu4x.net
 xn--2e0b75d37cr6mk6f57ftoh7sb.com
+xn--2e0bs28a9oa74jv5dwrb764b.com
 xn--2e0bt30aw7ha.com
 xn--2e0bu0fb6brwoknqda735f.com
+xn--2h3b11j1e348c03b.com
 xn--2i0b75tdmc00f9yan04a7ms.com
 xn--2i0b75tqwf9tap20a7jqnhg.com
 xn--2i0bj3zntdu7i61p.site
@@ -387,6 +390,7 @@ xn--9m1bs1pk4av3g31ilob.com
 xn--9m1bs1pk4ayyu99ma.com
 xn--9m1bs1pk4ayyupoagg.com
 xn--9m1bt1pi4ak8q95b.com
+xn--9m1bv2f83gq1dt0be2q71h.com
 xn--9m1bv2f83gq1dt0be2q71h.site
 xn--9m1bv2f83gq6c9yan04a7ms.com
 xn--9m1bv2fqtfmpb.com
@@ -666,6 +670,7 @@ xn--mp2b70qkzf1wht4c.com
 xn--mp2b70qpkd68t.com
 xn--mp2b70qr2m.com
 xn--mp2b70qt3f.com
+xn--mp2br4b56lq6p.com
 xn--mp2bs6hp9d63v.com
 xn--mp2bswp1r6vc.net
 xn--msi-r28oa.com
@@ -700,6 +705,7 @@ xn--o80b27imm44d698anog.com
 xn--o80b299a0ubd5b8vk.net
 xn--o80b32rpoe75ab2rt7a1ysvkj.com
 xn--o80b37i45ad0hgrunug.com
+xn--o80b37i91ol0c85hp3k.com
 xn--o80b41a23mizr8qf.com
 xn--o80b41ai41cuje7te.com
 xn--o80b41u38czm820at7a1ys.net
@@ -717,6 +723,7 @@ xn--o80b65li6oune.net
 xn--o80b65lj3g7qj80fc0i.com
 xn--o80b65lj3g7qj80fc0i.net
 xn--o80b65lj3g9tap20as7a1ysc6k.com
+xn--o80b67ohtmure8te.com
 xn--o80b87do7zujed7j.com
 xn--o80b87du8c1z0a8lf.com
 xn--o80b87du8c26n8kjt7a1ys.com
@@ -842,6 +849,7 @@ xn--ob0br1tw9hjoh.com
 xn--ob0bz8zboaw3r12fhxbs58a.com
 xn--oi2b171a3qfgrf6ob.com
 xn--oi2b30g3ukftic6d.com
+xn--oi2b30gbygng034cw8d.com
 xn--oi2b31hj3d9tap20a7jq.com
 xn--oi2b40g26wa.com
 xn--oi2ba146au9b8utjhk.com
@@ -897,6 +905,7 @@ xn--oy2bo5k9oao0lbuer2t4ja.com
 xn--oy2bo5k9oao1mq5d77u.com
 xn--p22b015avvc0sc.com
 xn--p22b015avvc0sc.org
+xn--p22b01k2qffxmc6c.site
 xn--p22b03ccvojol.com
 xn--p22b05r36an50a.kr
 xn--p22b07m8wnhsa.org
@@ -1027,6 +1036,8 @@ xn--v01b67owrc3tbp2p7xgs1n.net
 xn--v31br7s9oa42qb4br2nbzj.com
 xn--v42b29ighrmj13a7jq.com
 xn--v52ba188b9tap20a7jq.com
+xn--v52bk1bf47a.com
+xn--v52bk1bn2gu7i79k.com
 xn--v69al9gc7ld4j9zcn0j.net
 xn--v92b29i42ama439ed1exnc.net
 xn--v92bj1ak9k3vk.com
