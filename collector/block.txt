@@ -1,13 +1,14 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-09 06:55 (한국 시간)
+# 만든 시각: 2026-12-10 09:52 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1116
+# 개수: 1148
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
 baccarat-sites.co.kr
+bapautotosite.com
 betkrw213z.vip
 betkrw233d.com
 betkrw324x.vip
@@ -73,6 +74,7 @@ totosite-ko.com
 totosite-kr.org
 totosite.store
 totositebest.com
+totositecommunity.com
 totositefamily.com
 totositegogo.com
 totositegorilla.com
@@ -305,6 +307,7 @@ xn--939au0gx8lwse9yan04a7ms.com
 xn--950b52ttxgdpc.com
 xn--950b7f267cihe81g0ue.com
 xn--950ba4wk17f8gfrmbba.com
+xn--989ardn93co4f78d.com
 xn--9b6ba260bg6f.com
 xn--9g3bklr6m.org
 xn--9g4bnmb727eca088goyh.site
@@ -316,6 +319,7 @@ xn--9g4bom59hn0d7vgovl.com
 xn--9g4bom60a10f9wdj1c743a.net
 xn--9g4bom60a14lc5br7j47m.com
 xn--9g4bom60an6h8zbkwd743a.com
+xn--9g4bom60an6h8zbkwd743a.net
 xn--9g4bom60av7edyae3lcpbk27b.com
 xn--9g4bom60av7edyae3lcpbk27b.net
 xn--9g4bom60aw9p6nkhjdegz8c.com
@@ -338,6 +342,7 @@ xn--9g4bomh8pmwaa825m.net
 xn--9g4bomh8pv9ip8c.com
 xn--9g4bomh8py2fuoh.com
 xn--9g4bomi0m3ub6wxp6a.com
+xn--9g4bomi0m3ub6ynbvh.com
 xn--9g4bomi0m3ub71ao45b.net
 xn--9g4boml3g9uaba198b7yw.com
 xn--9g4bomm4kupc78u.com
@@ -385,6 +390,7 @@ xn--9l4bb683a9zbpwal4be30c.com
 xn--9m1b37iu3cnub.com
 xn--9m1b37iu3cnub.net
 xn--9m1b40ghqj9tam6bp5tdtnj3f84c.com
+xn--9m1b9hm2hjud59fx1ejqou4x.com
 xn--9m1b9hx7o6wb00a06pk5bd7sx11a.com
 xn--9m1b9hx7o6wb00a06pk5bd7sx11a.net
 xn--9m1b9hx7o6wb00a45u72j.com
@@ -407,10 +413,13 @@ xn--9m1bs1pk4av3g31ilob.com
 xn--9m1bs1pk4ayyu99ma.com
 xn--9m1bs1pk4ayyupoagg.com
 xn--9m1bt1pi4ak8q95b.com
+xn--9m1bv2f83g4wwa.com
 xn--9m1bv2f83gq1dt0be2q71h.com
 xn--9m1bv2f83gq1dt0be2q71h.site
 xn--9m1bv2f83gq6c9yan04a7ms.com
+xn--9m1bv2f83gq6c9yan04a7ms.net
 xn--9m1bv2fqtfmpb.com
+xn--9m1bv2fqtfmpb.net
 xn--9m1bv2fqtfmpbdyinon.com
 xn--9m1bv2fqtfmpbdzg93a126a75u.com
 xn--9m1bv2fqtfmpbdzgnq1b.com
@@ -426,6 +435,7 @@ xn--9m1bw7ncqai7k9yacte60b75u.net
 xn--9r2b17bi1i3nb36jlnd7xkrmk.com
 xn--9t4b11d99at9o8pg.com
 xn--9t4b11xitaa79nif.com
+xn--9t4b17d12ax7wa.com
 xn--9t4b17eb2igmf60b.com
 xn--9t4b17eb2igmf60b.shop
 xn--9t4b17eb2igmf60b.site
@@ -565,6 +575,9 @@ xn--hq1bm8jm1ba935c7olrvv.com
 xn--hq1bm8jm1ba935c7olrvv.net
 xn--hq1bm8jm2f1rhxa416a24x.com
 xn--hq1bm8jm2f1rhxa416a24x.net
+xn--hq1bm8jm2f1rhxa776ib9h.com
+xn--hq1bm8jm2f1rhxa776ib9h.net
+xn--hq1bm8jm2f80b85gu7b7a440u.com
 xn--hq1bm8jm2f80b91e62a08fk7fyq2a.com
 xn--hq1bm8jm2f80b91e62a08fk7fyq2a.net
 xn--hq1bm8jm2f80bx6jgrpitd9gq3d.com
@@ -601,6 +614,7 @@ xn--hq1btu75iita25g06w6rsnge.com
 xn--hq1btu75iita25g06w6rsnge.net
 xn--hq1btu75iita25g2wij0mg2vhgc79d.com
 xn--hq1btu75iita25g2wij0mg2vhgc79d.net
+xn--hq1btua063advd00njtl0jppoj.com
 xn--hq1btuk1kfxhwzioit0lc.com
 xn--hq1btuk1kfxhwzioit0lc.net
 xn--hq1bx4fp5bcud41hkpid7cuu9a.com
@@ -612,6 +626,7 @@ xn--hq1bxyi9ilvc66t.com
 xn--hu1b80mwna975a.com
 xn--hu1b80mwnae9m7piinc.com
 xn--hu1br5h25g9ta08ltsg71v.com
+xn--hu5b11lw7ba.com
 xn--hy1b43d3vlda641cnrebzbc9y.com
 xn--hy1b43de5b16e5s8a.site
 xn--hy1b43ds7ejb555bj6b2ys7xi.net
@@ -629,6 +644,10 @@ xn--hy1b84gp0c30f720a3ob68c.com
 xn--hy1b84gp0c30f9yan04alsqp5b63d.com
 xn--hy1b84gp0c31g8vkfvouyd.com
 xn--hy1b84gp0chr7a8tc.com
+xn--hy1ba84vq4m9yan04azyk32i.com
+xn--hy1ba84vq4m9yan04azyk32i.net
+xn--hy1ba84vw98absca.com
+xn--hy1ba84vwwgi71a.com
 xn--hy1bk0eixe35f7mh3wd.com
 xn--hy1bk0eixeh2m.com
 xn--hy1br1u9oa30m9ta60iyxr4qg.com
@@ -756,6 +775,8 @@ xn--o80b65lj3g7qj80fc0i.com
 xn--o80b65lj3g7qj80fc0i.net
 xn--o80b65lj3g9tap20as7a1ysc6k.com
 xn--o80b67ohtmure8te.com
+xn--o80b78ag5f8picxpnug.com
+xn--o80b87da063acs4anog0rb.com
 xn--o80b87do7zujed7j.com
 xn--o80b87du8c1z0a8lf.com
 xn--o80b87du8c26n8kjt7a1ys.com
@@ -786,8 +807,10 @@ xn--o80bo5sa455k8qf.com
 xn--o80bo73avlcoxf87g.com
 xn--o80bo7bvzeh6d80s3rf16i.com
 xn--o80bo9a340bpgb82l.com
+xn--o80bo9m3wgm0eb6dt7a1ys.site
 xn--o80bo9m3wgu2h71an0sfti.com
 xn--o80bo9moqkh2d87gsri.com
+xn--o80bp20a5saz4u71an0suje.site
 xn--o80bp7b95iesj89f2a891b6pixpd.com
 xn--o80bp7b95iesj89f2a891b6pixpd.net
 xn--o80bp7b95ifqh7kcg5k7az63b65icxdc4t.com
@@ -801,6 +824,7 @@ xn--o80bp7be4g3pb74q7jkx3dg7lcpm.net
 xn--o80bp8pdmgrth67c4ue.com
 xn--o80bp9m01nurecyj.com
 xn--o80bq7bg6nsvm8vf.com
+xn--o80bq93a1scnsbc6en0j.com
 xn--o80bq93a84bbug81g.com
 xn--o80bq93a9kfu7e79chqeeg.com
 xn--o80bq93ausd9b1h52k61hj7c.com
@@ -821,6 +845,7 @@ xn--o80bu99a99ah2d81iull.com
 xn--o80bw39amobxd25in9j.com
 xn--o80bw5kp1dowq8vfynb.com
 xn--o80bw5s10dvqeroe33c15l.com
+xn--o80bw5sy0dzqec0ft7a1ys.site
 xn--o80bw8r0zkuredyc.com
 xn--o80bw9m6pgzoj85f.com
 xn--o80bx03botbuzh7xg.com
@@ -835,6 +860,7 @@ xn--o80by1br44aihe81g.com
 xn--o80by50a9jb12ib8c6xg4yc4xq.com
 xn--o80by50a9jb12ib8c6xg4yc4xq.net
 xn--o80by50a9ugu3ejwgo8a.com
+xn--o80by81a59cxxc54at7a1ys.site
 xn--o80by81a7xa14lc5bt7a69lj7c.net
 xn--o80by81ae3a08m61ap2n64bb0p.com
 xn--o80by81ae3a08m61ap2n64bb0p.net
@@ -876,7 +902,9 @@ xn--ob0bn6iirj43eexbw2qdls.com
 xn--ob0bn6iirjnmg1tw.com
 xn--ob0bn6iirjnmg1twboe.com
 xn--ob0bo6iirjkmg5tw.com
+xn--ob0bo9fezleig09c3qj1yi.com
 xn--ob0bo9fzvs27c90b2zf14k75a.com
+xn--ob0bo9fzvsoid8ucbsd1ym.com
 xn--ob0bq1tw9ht7e.com
 xn--ob0br1tw9hjoh.com
 xn--ob0bz8zboaw3r12fhxbs58a.com
@@ -932,6 +960,7 @@ xn--on3bo5e9o51v6tjw5e.com
 xn--or3bo5d9o3n820a7zq.com
 xn--or3bo5d9o3n820a7zq.net
 xn--oy2b25th9ia03w.com
+xn--oy2b3jw6zm7j82d.com
 xn--oy2bj1c9zf9tag8litgyym42i.com
 xn--oy2bj9c91kmyk.com
 xn--oy2bj9c91kmyk.net
@@ -1004,6 +1033,7 @@ xn--tl3b86ix1btw4a.com
 xn--tl3br0i.com
 xn--tl3br0ndpm.com
 xn--tl3br0ndpm.net
+xn--tl3br2i16cnsb.com
 xn--tl3br2i1wdoyauem55f.com
 xn--tl3br2ih7bjtas6m.com
 xn--tl3br2ih7bjtas6m.net
@@ -1032,11 +1062,13 @@ xn--tl3br8uujg.com
 xn--tl3br8uz4f.com
 xn--tl3brer8o.com
 xn--tl3brot1i.com
+xn--tl3bryn0s.org
 xn--tl3bs2af4l46o.com
 xn--tl3bs2ak1p62lc2a.com
 xn--tl3bs2g0vfi5b.com
 xn--tl3bs2g7xav7e7xa2c38x.com
 xn--tl3bs2g7xav7edyae3lcpb.com
+xn--tl3bs2gdvb1wk.site
 xn--tl3bs2ge3a57d9wdj1c7zl.com
 xn--tl3bs2ge3a6zjb6b7xa99q.com
 xn--tl3bs2gfwbn0j.com
