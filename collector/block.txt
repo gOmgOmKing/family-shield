@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-10 09:52 (한국 시간)
+# 만든 시각: 2026-12-11 12:22 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1148
+# 개수: 1158
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -72,16 +72,20 @@ toto-site.org
 totomeoktwiblog.com
 totosite-ko.com
 totosite-kr.org
+totosite.agency
 totosite.store
+totosite777.com
 totositebest.com
 totositecommunity.com
 totositefamily.com
 totositegogo.com
 totositegorilla.com
 totositesi.com
+totositess.com
 totositetalk.com
 totositetop.com
 totositevip.com
+totositew.com
 totositeweb.com
 totositez.net
 totositezero.com
@@ -272,6 +276,7 @@ xn--739a882antd3pbp2p7xg.net
 xn--739a882antdda354flmb.com
 xn--739av1ghxmdtiowb18a.com
 xn--77-w81j.com
+xn--77-w81jg4n8vk.com
 xn--7m2b27fq0ev3hs6h.com
 xn--7m2b29e8ye9tap20aswh3tk.com
 xn--80-dz1j55m9yan04a7ms.com
@@ -311,6 +316,7 @@ xn--989ardn93co4f78d.com
 xn--9b6ba260bg6f.com
 xn--9g3bklr6m.org
 xn--9g4bnmb727eca088goyh.site
+xn--9g4bnmb727eca289g9uh.com
 xn--9g4bom11h8re7xi9ri.com
 xn--9g4bom11h8re7xi9ri.net
 xn--9g4bom57ao7m74oglc.net
@@ -723,6 +729,7 @@ xn--mp2b70qr2m.com
 xn--mp2b70qt3f.com
 xn--mp2br4b56lq6p.com
 xn--mp2bs6hp9d63v.com
+xn--mp2bs8dbvhl4e.net
 xn--mp2bswp1r6vc.net
 xn--msi-r28oa.com
 xn--o01b06l98a.com
@@ -780,6 +787,7 @@ xn--o80b87da063acs4anog0rb.com
 xn--o80b87do7zujed7j.com
 xn--o80b87du8c1z0a8lf.com
 xn--o80b87du8c26n8kjt7a1ys.com
+xn--o80b87duuffwc480asmdx3e.com
 xn--o80b88a792bujed9c.com
 xn--o80b910a2ydl0b6xen0js3h.com
 xn--o80b968aflbkm28gn0j51a.com
@@ -1027,6 +1035,7 @@ xn--tl3b69eg9u.com
 xn--tl3b69eg9unlb.com
 xn--tl3b69emwep0s.com
 xn--tl3b69etuel7r5va.com
+xn--tl3b70o.com
 xn--tl3b78u.net
 xn--tl3b86ix1b5wh.com
 xn--tl3b86ix1btw4a.com
@@ -1073,6 +1082,7 @@ xn--tl3bs2ge3a57d9wdj1c7zl.com
 xn--tl3bs2ge3a6zjb6b7xa99q.com
 xn--tl3bs2gfwbn0j.com
 xn--tl3bs2ggxhnwa994a1kd.site
+xn--tl3bs2gi8d6zd.com
 xn--tl3bs2gt3f3ub71a.site
 xn--tl3bs2gtvd3yed2p.net
 xn--tl3bs2if7bwza.com
