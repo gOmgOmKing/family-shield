@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-16 13:43 (한국 시간)
+# 만든 시각: 2026-12-17 04:55 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1373
+# 개수: 1377
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -82,12 +82,14 @@ totosite.agency
 totosite.casino
 totosite.store
 totosite777.com
+totositeai.com
 totositebest.com
 totositecommunity.com
 totositefamily.com
 totositegogo.com
 totositegorilla.com
 totositehere.com
+totositem.com
 totositesi.com
 totositess.com
 totositetalk.com
@@ -880,6 +882,7 @@ xn--o80b27i69npibp5en0j.net
 xn--o80b27i9zbow2a8qfsri.com
 xn--o80b27imm44d698anog.com
 xn--o80b299a0ubd5b8vk.net
+xn--o80b299a0ubd5b8vk.site
 xn--o80b32rbqau13b8qff7f.com
 xn--o80b32rpoe75ab2rt7a1ysvkj.com
 xn--o80b37i45ad0hgrunug.com
@@ -926,6 +929,7 @@ xn--o80bl47baa331d.com
 xn--o80bl47bgkd5xd.com
 xn--o80bl47bgkd9rf.net
 xn--o80bl47bgkdi7et6g.com
+xn--o80bl47bgkdi7et6g.net
 xn--o80bl47bgkdunl.com
 xn--o80bl6jwtflrdcson6g.com
 xn--o80bl6jwtflrdcson6g.net
