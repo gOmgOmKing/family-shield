@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-17 04:55 (한국 시간)
+# 만든 시각: 2026-12-18 01:30 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1377
+# 개수: 1383
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -161,6 +161,7 @@ xn--220bo9mvoh85avygvtcx6f.com
 xn--220bp2k25d91gu6eqsg.com
 xn--220bp2k2njjzdr6aq1i8r0a.com
 xn--220bt2qb2eszav0lpqddi01i9u5a.com
+xn--220bu3cwzmd1iowb18a.com
 xn--220bv2fbui1lgwsdrscuxbl04d.com
 xn--220bv2fu5c71h4qf5ngtoh.com
 xn--220bv2fu5cvwgo4af62aukcn2b.com
@@ -352,6 +353,7 @@ xn--88-y81jy52a9he.com
 xn--910b14l3zh9tae8lktg71v.com
 xn--910b3b271ewjak3nqsg.com
 xn--910ba114g.com
+xn--910bp3ulwe5udrsc.com
 xn--910bqqp2piti9xizqd14kurgfuc.com
 xn--910bw5cb1s9tav3utmc743a.com
 xn--911-533mq6x08jjtlu4x.com
@@ -468,6 +470,7 @@ xn--9m1b9hx7o6wb00a06pk5bd7sx11a.com
 xn--9m1b9hx7o6wb00a06pk5bd7sx11a.net
 xn--9m1b9hx7o6wb00a45u72j.com
 xn--9m1b9hx7o6wb00a45u72j.net
+xn--9m1b9hx7ofqhwzi9no26e2xc.com
 xn--9m1b9hx7oktcq5bbwzxra.com
 xn--9m1b9hx7oktcq5bbwzxra.net
 xn--9m1b9hx7oktcq5bi6guvnhuav00g.com
@@ -1148,12 +1151,14 @@ xn--oy2b25co4f3pbp2p7xg.com
 xn--oy2b25co5e9tap20a7jq.net
 xn--oy2b25th9ia03w.com
 xn--oy2b3jw6zm7j82d.com
+xn--oy2ba736c9tap20advoba99s.com
 xn--oy2bj1c9zf9tag8litgyym42i.com
 xn--oy2bj9c91kmyk.com
 xn--oy2bj9c91kmyk.net
 xn--oy2bk9c7xlflo.com
 xn--oy2bk9ce11a.com
 xn--oy2bn5k9oar1mm5d77u.com
+xn--oy2bo5k9oa51v6tm3qb.com
 xn--oy2bo5k9oan5ofva33e743a.com
 xn--oy2bo5k9oao0lbuer2t4ja.com
 xn--oy2bo5k9oao1mq5d77u.com
@@ -1367,6 +1372,7 @@ xn--wh1br5qn2d3pbm2h56e7qj.com
 xn--wk0bp76a7oac110dcueea232t.com
 xn--wl2b75iizccyya.com
 xn--wl2b75iizccyya.net
+xn--xy1b23g3rh9tap20a7jq.com
 xn--z-ex2f.com
 xn--z-ex2f77ju7i.com
 xn--z-ex2f77ju7i.net
