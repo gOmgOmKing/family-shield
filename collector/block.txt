@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-18 01:30 (한국 시간)
+# 만든 시각: 2026-12-19 01:13 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1383
+# 개수: 1393
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -323,6 +323,7 @@ xn--3v0bp9vnwdu7i.com
 xn--4-dx2fg8jv3h.com
 xn--5-dx2fg8jv3h.com
 xn--63-w81j.com
+xn--63-w81jg4n8vk.com
 xn--6i0b39d76av6vknqnug.com
 xn--6i0bp5c08bv2qk6f57ftoh.com
 xn--6i0bp8gqyj33e8vk.site
@@ -340,6 +341,7 @@ xn--7m2b29e8ye9tap20aswh3tk.com
 xn--80-dz1j55m9yan04a7ms.com
 xn--80-j74i348ak1pnug.com
 xn--80-y81j.com
+xn--80-y81j.site
 xn--80-y81j93n8vk.site
 xn--80-y81j93n8vk.xyz
 xn--80-y81ji4njnj.com
@@ -378,6 +380,7 @@ xn--950ba4wk17f8gfrmbba.com
 xn--989ardn93co4f78d.com
 xn--9b6ba260bg6f.com
 xn--9g3bklr6m.org
+xn--9g4b1f5jp5qesa06efvzr5c.com
 xn--9g4bnmb217c7tcda238k97f.com
 xn--9g4bnmb727eca088goyh.site
 xn--9g4bnmb727eca289g9uh.com
@@ -416,6 +419,7 @@ xn--9g4bomi0m3ub6wxp6a.com
 xn--9g4bomi0m3ub6ynbvh.com
 xn--9g4bomi0m3ub71ao45b.net
 xn--9g4boml3g9uaba198b7yw.com
+xn--9g4boml8k58bs4sekc.com
 xn--9g4bomm4kupc78u.com
 xn--9g4bomm4kupc78utsd.com
 xn--9g4bomm4kuua70dzuup9e.com
@@ -750,6 +754,7 @@ xn--hu1b80mwnae9m7piinc.com
 xn--hu1br5h25g9ta08ltsg71v.com
 xn--hu5b11lw7ba.com
 xn--hy1b43d3vlda641cnrebzbc9y.com
+xn--hy1b43d3xk9tap20ap1kvig.com
 xn--hy1b43de5b16e5s8a.site
 xn--hy1b43ds7ejb555bj6b2ys7xi.net
 xn--hy1b45cbxm9tap20a7jq.org
@@ -949,6 +954,7 @@ xn--o80bm6jxtf75c7mkq234bwobx74a5jc83i.com
 xn--o80bn2vokhhlc81i.com
 xn--o80bn2vokhhlc81iqve.com
 xn--o80bn4euvk3yl8vfk5j.com
+xn--o80bn4mr2cs7r8vf.com
 xn--o80bn8j0yiz2ac1tt7a1ys.com
 xn--o80bn8jdh567a91inkh.com
 xn--o80bo5sa455k8qf.com
@@ -1116,6 +1122,7 @@ xn--oi3b27f9o51v7tjv5e.com
 xn--ok0b06q0obky3c.com
 xn--ok0b408ae3ad3fba918b75i.org
 xn--ok0b65d42a497abvjn6gxup.xyz
+xn--ok0b65db5zlgd8rh.com
 xn--ok0b89o1wdi1mf9jfoa.org
 xn--ok0bj0is2dlya60a.com
 xn--ok0bm0vglffrfba02il5f.com
@@ -1182,6 +1189,7 @@ xn--pq1bx0hprza254b.com
 xn--qn1b018a9rheif.com
 xn--qn1b42j19h3wc7xp2wbfzofye.com
 xn--qn1b520aulc92bg58a.com
+xn--qn1b77g1tfpofbv3a.com
 xn--qn1bt49a2wdc3l.com
 xn--qn1by9fc9fk2ysvbgwc.com
 xn--sc-cv4jswp20a7jq.com
@@ -1244,6 +1252,7 @@ xn--tl3br0ndpm.net
 xn--tl3br2a83g10dcm424c.com
 xn--tl3br2i16cnsb.com
 xn--tl3br2i1wdoyauem55f.com
+xn--tl3br2i67m.com
 xn--tl3br2ih7bjtas6m.com
 xn--tl3br2ih7bjtas6m.net
 xn--tl3br2ikse49i.com
@@ -1358,6 +1367,7 @@ xn--vg1byy97lh8dp7d7zmrvvf1d.com
 xn--vg1byy97lh8dp7d7zmrvvf1d.net
 xn--vh3b29f9o51v69k3hd.com
 xn--vh3b29f9o51vn8jxpdi6a.com
+xn--vh3byj77ju7idii.com
 xn--vj1b01hosexpn7vn.com
 xn--vk1b75ornat4y.com
 xn--vk1b80t2ncda354flmb.com
