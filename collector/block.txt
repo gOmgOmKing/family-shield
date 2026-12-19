@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-19 01:13 (한국 시간)
+# 만든 시각: 2026-12-20 00:27 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1393
+# 개수: 1402
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -26,7 +26,9 @@ cabtotosite.com
 cantiktotosite.com
 casino-sites-korea.co.kr
 casinogames.co.kr
+casinonews.co.kr
 cubetour.co.kr
+elizabeth.kr
 flokitotosite.com
 ihcasino.co.kr
 jeparatotosite.com
@@ -66,10 +68,12 @@ pokerface.kr
 safe-majorsite.com
 safebet.kr
 safetotosite.xyz
+sapitotosite.com
 sempurnatotosite.com
 semuttoto-site.com
 slotistes.co.kr
 slotmachine.kr
+somatoto-site.com
 sportstotosite.net
 top1totosite.com
 toto-site-build.com
@@ -99,6 +103,7 @@ totositew.com
 totositeweb.com
 totositez.net
 totositezero.com
+tutitoto-site.com
 xn----377e210dpgb82lfta.com
 xn----377e27mo8ebuunug.com
 xn----377e27mp8u8lf.com
@@ -151,6 +156,7 @@ xn--220bm1unzdjre1ral8m.com
 xn--220bm1unzdjrem7ci3cfvb.com
 xn--220bm1unzdjremc12z.com
 xn--220bm1unzdjrenufmona.com
+xn--220bm1urmfp3bo7b18a.com
 xn--220bm3b5yxba498bqsg.com
 xn--220bm5bi7o33eulfqsgfpu.com
 xn--220bm5bi7o73eplfg0ef7x.com
@@ -235,6 +241,7 @@ xn--2i0bk0eo4mu8ic2enoi.com
 xn--2i0bl4p2ds2ag8lw7rtwnx4fhpi.com
 xn--2i0bx5chxq3zeulfhxaq6n.com
 xn--2i0bx5chxq3zeulfqsge1y.com
+xn--2i0bx5chxqdtimtay4bu2b.com
 xn--2i0bx5chxqdtiowb18as70d.com
 xn--2i0bz3i6tf1saz8g0wij0mu4x.com
 xn--2i0bz3i6tf1saz8g0wij0mu4x.net
@@ -1100,6 +1107,7 @@ xn--oi2b30g3ukftic6d.com
 xn--oi2b30gbygng034cw8d.com
 xn--oi2b30ghxt.net
 xn--oi2b31hj3d9tap20a7jq.com
+xn--oi2b31hl3d6tada335iea232t.com
 xn--oi2b40g26wa.com
 xn--oi2ba146au9b8utjhk.com
 xn--oi2bo1a77o9tap20a7jq.com
@@ -1189,6 +1197,7 @@ xn--pq1bx0hprza254b.com
 xn--qn1b018a9rheif.com
 xn--qn1b42j19h3wc7xp2wbfzofye.com
 xn--qn1b520aulc92bg58a.com
+xn--qn1b520avsd1uigpk.com
 xn--qn1b77g1tfpofbv3a.com
 xn--qn1bt49a2wdc3l.com
 xn--qn1by9fc9fk2ysvbgwc.com
