@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-23 02:31 (한국 시간)
+# 만든 시각: 2026-12-24 02:13 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1457
+# 개수: 1494
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -11,6 +11,7 @@ baccarat-kr.co.kr
 baccarat-sites.co.kr
 bapautotosite.com
 bensintotosite.com
+bestcasinositesko.co.kr
 betkrw213z.vip
 betkrw233d.com
 betkrw324x.vip
@@ -129,6 +130,22 @@ xn----377ew6sgqjg6fqvd14k.com
 xn----377ew80aszm8vff5g.com
 xn----377ez4duujg8jc5m14h.com
 xn----vb6e5e83pd3jqp1a1jh.com
+xn--12-jd0j43hltot9o.com
+xn--12-xn6iy0tx6c0wij0mu4x.com
+xn--12-xn6iy0tx6c0wij0mu4x.net
+xn--12-xn6iy0tx6cy6w.com
+xn--12-xn6iy0tx6cy6w.net
+xn--12-y81j93n8vk.net
+xn--12-y81jh50ea.com
+xn--12-y81jh5k9rkosr.com
+xn--12-y81ji4njnj.com
+xn--12-y81jn17aue.com
+xn--12-y81jo1l8t2a.com
+xn--12-y81jo1l8t2a.net
+xn--12-y81jr1l8t2a.com
+xn--12-y81jr1l8t2a.net
+xn--12-y81jr1l9yan04a7ms.com
+xn--12-y81jr1l9yan04a7ms.net
 xn--16-w81jk4njnj.com
 xn--16-w81jt1l8t2a.com
 xn--1xbet-fh5v98ag18a72w.com
@@ -171,6 +188,7 @@ xn--220bo9mvoh85avygvtcx6f.com
 xn--220bp2k25d91gu6eqsg.com
 xn--220bp2k2njjzdr6aq1i8r0a.com
 xn--220bt2qb2eszav0lpqddi01i9u5a.com
+xn--220bu3cwzmd1i.com
 xn--220bu3cwzmd1iowb18a.com
 xn--220bv2fbui1lgwsdrscuxbl04d.com
 xn--220bv2fu5c71h4qf5ngtoh.com
@@ -293,6 +311,7 @@ xn--2o2bk3fz1dv1g.com
 xn--2q1bm4i2sh3lbo9esjg3s7vjsre.com
 xn--2q1bn6i62gymaz8ce2q71h.com
 xn--2q1bp1r9rc3sbm4fy1g7xim3l.net
+xn--2q1bv3xe3ak2ec7f7xh.com
 xn--2q1bw0w9oa39jcnfbployh.com
 xn--2s2b21n12aqa439e7xgu1l.site
 xn--2s2b25p9lma29u.com
@@ -373,6 +392,7 @@ xn--88-xn6iy0t7wis9hfmcs4fcp4a.net
 xn--88-y81j93ntlfvnbeygy9b39a.com
 xn--88-y81jy52a9he.com
 xn--910b14l3zh9tae8lktg71v.com
+xn--910b26cv8u1uegqv.com
 xn--910b3b271ewjak3nqsg.com
 xn--910ba114g.com
 xn--910bp3ulwe5udrsc.com
@@ -521,6 +541,7 @@ xn--9m1bv2f83gq6c9yan04a7ms.com
 xn--9m1bv2f83gq6c9yan04a7ms.net
 xn--9m1bv2fqtfmpb.com
 xn--9m1bv2fqtfmpb.net
+xn--9m1bv2fqtfmpb.site
 xn--9m1bv2fqtfmpbdyinon.com
 xn--9m1bv2fqtfmpbdzg93a126a75u.com
 xn--9m1bv2fqtfmpbdzgnq1b.com
@@ -652,6 +673,7 @@ xn--h11bw6uca587dv7a63v.com
 xn--h32b23v9la313aa.com
 xn--h32bj7bt5lznc.com
 xn--h32bk7bk0p.com
+xn--h32bk7bw0p.com
 xn--h40bv14bfgha.com
 xn--h40bz6lw6i71e.com
 xn--h49a03k8unh6mx9ca.com
@@ -760,6 +782,8 @@ xn--hq1bm8jtxcowe7sb26qrow.com
 xn--hq1bm8jtxcowe7sb26qrow.net
 xn--hq1bn4emm44d7pu72ajtlu4x.com
 xn--hq1bn4emm44d7pu72ajtlu4x.net
+xn--hq1bn4ep0czwdb3ggzl5a611kbvl.com
+xn--hq1bn4ep0czwdb3ggzl5a611kbvl.net
 xn--hq1bo4edyck02bqua.site
 xn--hq1br2h43af9nwzio0k9lj.com
 xn--hq1br2h43af9nwzio0k9lj.net
@@ -923,6 +947,7 @@ xn--o80b27i1vpn9b81il8c.com
 xn--o80b27i3wj2weoxbjwdfvbg2t.com
 xn--o80b27i3wjzyd93b4uffsbg2t.com
 xn--o80b27i69npibp5en0j.net
+xn--o80b27i85eitm9xcm0jba.com
 xn--o80b27i97fgzkb0cn0j.com
 xn--o80b27i9zbow2a8qfsri.com
 xn--o80b27imm44d698anog.com
@@ -961,6 +986,9 @@ xn--o80b67oa60sk90anug.com
 xn--o80b67ohtmure8te.com
 xn--o80b78ag5f8picxpnug.com
 xn--o80b78au7novah7q5qm14h.com
+xn--o80b810a86dw7d8rha.net
+xn--o80b810aitap6lc6dt7a1ysa.com
+xn--o80b810altal6lrwc3td15la.com
 xn--o80b87da063acs4anog0rb.com
 xn--o80b87do7zujed7j.com
 xn--o80b87du8c1z0a8lf.com
@@ -981,6 +1009,8 @@ xn--o80bl47bgkd5xd.com
 xn--o80bl47bgkd9rf.net
 xn--o80bl47bgkdi7et6g.com
 xn--o80bl47bgkdi7et6g.net
+xn--o80bl47bgkdi7et6g.shop
+xn--o80bl47bgkdi7et6g.site
 xn--o80bl47bgkdunl.com
 xn--o80bl6jwtflrdcson6g.com
 xn--o80bl6jwtflrdcson6g.net
@@ -1149,6 +1179,9 @@ xn--oi2b40g26wa.com
 xn--oi2ba146au9b8utjhk.com
 xn--oi2bo1a77o9tap20a7jq.com
 xn--oi2bo7bcwd37g8vk35m.com
+xn--oi2bs7h3wd9ta82uinc61obwk.com
+xn--oi2bs7h3wd9ta82uinc61obwk.net
+xn--oi2bs7hpuk1ihb9da.com
 xn--oi2bskh1c79m9yan04a7ms.com
 xn--oi2bskh1c79m9yan04a7ms.net
 xn--oi2bskh1ce0e.com
@@ -1163,6 +1196,7 @@ xn--oi2by2hnwespgc4c.com
 xn--oi2by2hnweu7i65g.com
 xn--oi2by2hnweu7i65g.net
 xn--oi2by2hs6r.com
+xn--oi2by2hsf811b8pi.com
 xn--oi3b27f9o51v7tjv5e.com
 xn--oi3ba246a9tap20a7jq.com
 xn--ok0b06q0obky3c.com
@@ -1340,6 +1374,8 @@ xn--tl3br8uz4f.com
 xn--tl3brer8o.com
 xn--tl3brer8o14q.com
 xn--tl3brot1i.com
+xn--tl3brwi3fi3e94dsub.com
+xn--tl3brwi8d9tap20a7jq.com
 xn--tl3bryn0s.org
 xn--tl3bs2af4l46o.com
 xn--tl3bs2ak1p62lc2a.com
@@ -1415,6 +1451,7 @@ xn--v52b19jh8ekzb.ink
 xn--v52ba188b9tap20a7jq.com
 xn--v52bk1bf47a.com
 xn--v52bk1bn2gu7i79k.com
+xn--v52bo7i7oac278betgea232t.com
 xn--v69al9gc7ld4j9zcn0j.net
 xn--v69ar73azpc9ta82uinc743a.com
 xn--v92b29i42ama439ed1exnc.net
