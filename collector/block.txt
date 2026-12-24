@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-24 02:13 (한국 시간)
+# 만든 시각: 2026-12-25 02:14 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1494
+# 개수: 1495
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -1468,6 +1468,7 @@ xn--vg1byy97lh8dp7d7zmrvvf1d.com
 xn--vg1byy97lh8dp7d7zmrvvf1d.net
 xn--vh3b29f9o51v69k3hd.com
 xn--vh3b29f9o51vn8jxpdi6a.com
+xn--vh3bn60ba.com
 xn--vh3byj77ju7idii.com
 xn--vj1b01hosexpn7vn.com
 xn--vk1b75ornat4y.com
