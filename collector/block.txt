@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-25 02:14 (한국 시간)
+# 만든 시각: 2026-12-26 02:13 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1495
+# 개수: 1515
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -66,12 +66,14 @@ mtpolice88.com
 muktwi.com
 muktwi.net
 muktwi.org
+musitotosite-1.online
 mycasino.co.kr
 nekonekoslots.kr
 pandoratotosite.com
 pokerface.kr
 safe-majorsite.com
 safebet.kr
+safetotohub.com
 safetotosite.xyz
 sapitotosite.com
 sempurnatotosite.com
@@ -238,6 +240,7 @@ xn--2e0b75d37cr6mk6f57ftoh7sb.com
 xn--2e0bs28a9oa74jv5dwrb764b.com
 xn--2e0bt30aw7ha.com
 xn--2e0bu0fb6brwoknqda735f.com
+xn--2e0bz5en8s3hbp2p5nbc6l.com
 xn--2h3b11j1e348c03b.com
 xn--2i0b75tdmc.net
 xn--2i0b75tdmc00f8t2a.com
@@ -363,9 +366,12 @@ xn--63-w81jg4n8vk.com
 xn--63-y81j.com
 xn--6i0b39d76av6vknqnug.com
 xn--6i0bp5c08bv2qk6f57ftoh.com
+xn--6i0bp8g3zo3ibp2p7xg.com
+xn--6i0bp8g3zoda354flmb.com
 xn--6i0bp8gqyj33e8vk.site
 xn--6i0bp8gqyj3je9yan04a7ms.com
 xn--6o2b99a08j9tap20a7jq.com
+xn--6w2b8el0l40dt1be2q71hgrg.com
 xn--7-3x5ew15b1wetxbe2q71h.com
 xn--739a882antd3pbp2p7xg.net
 xn--739a882antdda354flmb.com
@@ -402,7 +408,9 @@ xn--911-533mq6x08jjtlu4x.com
 xn--911-533mq6x08jjtlu4x.net
 xn--911-d24nl1an04a7ms.com
 xn--911-d24nl1an04a7ms.net
+xn--911-jl1n.com
 xn--911-jl1n.net
+xn--911-jl1n37qnom.com
 xn--911-jl1n705fa.com
 xn--911-jl1n87q6zk.com
 xn--911-jl1ns0o93a126a75u.com
@@ -503,6 +511,7 @@ xn--9l4b9xc8k71ejoi.net
 xn--9l4b9xk1dm4e71g.com
 xn--9l4b9xp6c3xf7vg7yk.com
 xn--9l4b9xp6cuzac8h7pinokf9e.com
+xn--9l4ba33hxyfsrfda259e.com
 xn--9l4ba33hy8mca238dnrp.com
 xn--9l4bb05f02nv7ay20aiwd9g.com
 xn--9l4bb431at7cv7al0v.com
@@ -570,6 +579,7 @@ xn--9y2b23k9oa51v7tja141d.com
 xn--9y2b23k9oa51v7tjv5e.com
 xn--9y2bnqb761elvhca231al9u.net
 xn--9y2bnql9njmgw9bsus.net
+xn--9y2bo6le3au7kq5a70p00f.com
 xn--9y2boqa961elvh8tc0tt.com
 xn--9y2boqa961elvh8tc0tt.net
 xn--9y2bx7c26z.com
@@ -697,6 +707,7 @@ xn--hk3bkdx9bs3g83l.com
 xn--hk3bq2a660ba.site
 xn--hk3bq2ae2d9tap20a7jq.com
 xn--hk3bq2ae2d9tap20a7jq.net
+xn--hq1b05ipoa09e2wrz1b.com
 xn--hq1b05ipoa43e96h7olrvv.com
 xn--hq1b05ipoa43e96h7olrvv.net
 xn--hq1b05ipoa82s8sg1ucw07ajla.com
@@ -801,6 +812,7 @@ xn--hq1bx4fp5bf5kt5g53b6a440u7sc.net
 xn--hq1bx9mc6d9tap20as9o3gb.net
 xn--hq1bxyi9ifxh7zfomcexbu57c.com
 xn--hq1bxyi9ilvc66t.com
+xn--hs0by0egtib2c80t.com
 xn--hu1b80mwna975a.com
 xn--hu1b80mwnae9m7piinc.com
 xn--hu1br5h25g9ta08ltsg71v.com
@@ -982,6 +994,7 @@ xn--o80b65li6oune.net
 xn--o80b65lj3g7qj80fc0i.com
 xn--o80b65lj3g7qj80fc0i.net
 xn--o80b65lj3g9tap20as7a1ysc6k.com
+xn--o80b65ljuhu2h71an0s.com
 xn--o80b67oa60sk90anug.com
 xn--o80b67ohtmure8te.com
 xn--o80b78ag5f8picxpnug.com
@@ -1071,6 +1084,7 @@ xn--o80brsu2z8xc7ypn0gc4jcle.com
 xn--o80brsu2z8xc9yan04aejbg2tcpm47e.com
 xn--o80brsu2zdpdjsk3rc15lfpp.com
 xn--o80brsu2zzpjue52k1ulfpp.com
+xn--o80bs79a22cu6f75a.com
 xn--o80bt81b2e20i85h.com
 xn--o80bt8ji7mwpda733e8wi.com
 xn--o80bt8vgtat8w91cn0j.com
@@ -1080,6 +1094,7 @@ xn--o80bu99a99ah2d81iull.com
 xn--o80bu99anb53hbyen0jtni.site
 xn--o80bu99ao0cu6f85a.com
 xn--o80bv8r3td7rl80fn8ck6h.com
+xn--o80bv8r4qb79e8tmt7a1ys.com
 xn--o80bv8r68dvwhs8bntl1td.com
 xn--o80bv8ra819k8qf.com
 xn--o80bw39amobxd25in9j.com
@@ -1116,6 +1131,7 @@ xn--o80by81ae3a08m61ap2n64bb0p.com
 xn--o80by81ae3a08m61ap2n64bb0p.net
 xn--o80by81ae3a08m61ap2n64bkxj.com
 xn--o80by81ae3az1f13es7a32n6lc.com
+xn--o80by81af7cb4d71an0s0rb.com
 xn--o80by81af7cb4d71an0s0rb.net
 xn--o80by81agsfmwa85osrh.net
 xn--o80by81atne3ub71an0s02m.site
@@ -1201,6 +1217,7 @@ xn--oi3b27f9o51v7tjv5e.com
 xn--oi3ba246a9tap20a7jq.com
 xn--ok0b06q0obky3c.com
 xn--ok0b408ae3ad3fba918b75i.org
+xn--ok0b576a9oa33lba918b7yw.net
 xn--ok0b65d42a497abvjn6gxup.xyz
 xn--ok0b65db5zlgd8rh.com
 xn--ok0b89o1wdi1mf9jfoa.org
@@ -1244,6 +1261,9 @@ xn--oy2bj9c91kmyk.com
 xn--oy2bj9c91kmyk.net
 xn--oy2bk9c7xlflo.com
 xn--oy2bk9ce11a.com
+xn--oy2bk9cn0f1tfr5d.com
+xn--oy2bk9cq0fxtf6vc.com
+xn--oy2bk9cq5l.com
 xn--oy2bn5k9oar1mm5d77u.com
 xn--oy2bo5k9oa51v6tm3qb.com
 xn--oy2bo5k9oan5ofva33e743a.com
