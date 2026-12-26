@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-26 02:13 (한국 시간)
+# 만든 시각: 2026-12-27 01:18 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1515
+# 개수: 1529
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -12,6 +12,7 @@ baccarat-sites.co.kr
 bapautotosite.com
 bensintotosite.com
 bestcasinositesko.co.kr
+besttotosites-kr.co.kr
 betkrw213z.vip
 betkrw233d.com
 betkrw324x.vip
@@ -148,6 +149,8 @@ xn--12-y81jr1l8t2a.com
 xn--12-y81jr1l8t2a.net
 xn--12-y81jr1l9yan04a7ms.com
 xn--12-y81jr1l9yan04a7ms.net
+xn--16-dl9iz4lr0i.com
+xn--16-js1iq56c2lm.com
 xn--16-w81jk4njnj.com
 xn--16-w81jt1l8t2a.com
 xn--1xbet-fh5v98ag18a72w.com
@@ -173,6 +176,7 @@ xn--220bk33a7xckyet0p45g.com
 xn--220bk33auxcra258b78s.com
 xn--220bm1ul0g5f18aitl8bba.com
 xn--220bm1ul0gdzabt61bba765m.com
+xn--220bm1ul0glnb82at47aa.com
 xn--220bm1umwek3co4b18a651bj9d5h.com
 xn--220bm1unzd25bc8cqsi.com
 xn--220bm1unzdjre1ral8m.com
@@ -360,6 +364,7 @@ xn--3o2bm9m9oa48ab2rksljwf.com
 xn--3v0b3rh8zk4eulfqsg.com
 xn--3v0bp9vnwdu7i.com
 xn--4-dx2fg8jv3h.com
+xn--4g4bxmb37km2pda259e.com
 xn--5-dx2fg8jv3h.com
 xn--63-w81j.com
 xn--63-w81jg4n8vk.com
@@ -392,6 +397,7 @@ xn--82-j74i651f8gf.com
 xn--82-j74i844c8xit7a1ys.com
 xn--88-cb5j07bm2h56e51ac8t.com
 xn--88-j74ix69d91dxj14z.com
+xn--88-oj9iqcy86dlpg.com
 xn--88-q35i57t7mj.shop
 xn--88-xn6iy0t7wis9hfmcs4fcp4a.com
 xn--88-xn6iy0t7wis9hfmcs4fcp4a.net
@@ -512,6 +518,7 @@ xn--9l4b9xk1dm4e71g.com
 xn--9l4b9xp6c3xf7vg7yk.com
 xn--9l4b9xp6cuzac8h7pinokf9e.com
 xn--9l4ba33hxyfsrfda259e.com
+xn--9l4ba33hy8mca238dnqf.com
 xn--9l4ba33hy8mca238dnrp.com
 xn--9l4bb05f02nv7ay20aiwd9g.com
 xn--9l4bb431at7cv7al0v.com
@@ -610,6 +617,7 @@ xn--bb0bn31ap8hxd.net
 xn--bb0bn31aqtdv3h.com
 xn--bb0bw4m8vgo5i.com
 xn--bb0bw4monk9tas4rqvd71z8hc.net
+xn--bh3bz3hba33iuin73aea270g.com
 xn--bj0bv9dgti3sj5mhkncfvbg2t.com
 xn--bj0bv9dgtit9pcwcn0j.com
 xn--bk1ba128h9tap20a7jq.com
@@ -632,6 +640,7 @@ xn--bk1ba326ei6d9rkosr.com
 xn--bk1ba326ei6d9rkosr.net
 xn--bk1ba326euilue.com
 xn--bp2bm3eo0eowi97oena.com
+xn--bq7bmva708a.com
 xn--bx3bm1chcr3ap11a7jq.com
 xn--by3bm1de3a08m73f1ph.com
 xn--c79a502atlgx5c.com
@@ -698,6 +707,7 @@ xn--h49ax9yh9e3mbo9eetge2a79w.site
 xn--h62b25i9oa51v71j9ve.com
 xn--hc0b180a3ji0nl.com
 xn--hg3bkn83ju7i71l.com
+xn--hi2bk3h.com
 xn--hi2bl3hnweire94dsub.com
 xn--hi5b27ooyba.com
 xn--hj2bw0h7tj.com
@@ -864,6 +874,7 @@ xn--ibw-y61mh58gn5f.com
 xn--ij2bu3cvyeq41a.com
 xn--iq1b38p7yqa.com
 xn--iq1bj3ohsa.com
+xn--jb0bv40bba37km2pda259e.com
 xn--jb0bx19a9oa51v78jvne.com
 xn--jj0b51zhsa732aue.com
 xn--jk1blpq1nfqhwziuzpwrd.com
@@ -1353,6 +1364,7 @@ xn--tl3b69emwep0s.com
 xn--tl3b69et6eozlbsf.com
 xn--tl3b69etuel7r5va.com
 xn--tl3b70o.com
+xn--tl3b747a5od.com
 xn--tl3b78u.net
 xn--tl3b86ix1b5wh.com
 xn--tl3b86ix1btw4a.com
@@ -1404,7 +1416,9 @@ xn--tl3bs2g0vfi5b.net
 xn--tl3bs2g7xav7e7xa2c38x.com
 xn--tl3bs2g7xav7edyae3lcpb.com
 xn--tl3bs2gbqefrcq9a.net
+xn--tl3bs2gca587dv7ak0za.com
 xn--tl3bs2gdvb1wk.site
+xn--tl3bs2ge3a08m73fm8ea.com
 xn--tl3bs2ge3a57d9wdj1c7zl.com
 xn--tl3bs2ge3a6zjb6b7xa99q.com
 xn--tl3bs2ge3ah3fp8cuxb72p.site
