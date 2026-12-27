@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-27 01:18 (한국 시간)
+# 만든 시각: 2026-12-28 01:57 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1529
+# 개수: 1549
 1wincasinoguide.kr
 1x-casino-slots.kr
 anonymous-casino.co.kr
@@ -38,6 +38,7 @@ jatengtotosite.com
 jeparatotosite.com
 jokertotosite.com
 kingdomtoto-site.com
+korbet713.com
 koreatotosite.com
 korwin12i7.com
 korwin24i9.com
@@ -153,6 +154,7 @@ xn--16-dl9iz4lr0i.com
 xn--16-js1iq56c2lm.com
 xn--16-w81jk4njnj.com
 xn--16-w81jt1l8t2a.com
+xn--18-4y0jt1utvb53fpoi7vj.com
 xn--1xbet-fh5v98ag18a72w.com
 xn--2-dx2fg8jv3h.com
 xn--220b18fuvj3idu5fqsgsox.com
@@ -517,6 +519,7 @@ xn--9l4b9xc8k71ejoi.net
 xn--9l4b9xk1dm4e71g.com
 xn--9l4b9xp6c3xf7vg7yk.com
 xn--9l4b9xp6cuzac8h7pinokf9e.com
+xn--9l4ba33h81hnodda259emjh.com
 xn--9l4ba33hxyfsrfda259e.com
 xn--9l4ba33hy8mca238dnqf.com
 xn--9l4ba33hy8mca238dnrp.com
@@ -582,6 +585,7 @@ xn--9t4bp8dm9ma17q.com
 xn--9w3bo1c9o38a85hqoan8ni0spjg.com
 xn--9w3bo1c9o51vdiln2bq1b.com
 xn--9w3bo1c9oo9i7rdk1c4tqdtj.com
+xn--9y2b21kgk1kt0de2q71herg.com
 xn--9y2b23k9oa51v7tja141d.com
 xn--9y2b23k9oa51v7tjv5e.com
 xn--9y2bnqb761elvhca231al9u.net
@@ -596,12 +600,16 @@ xn--aa-y81jr1l9yan04a7ms.com
 xn--abc-jl1n064brfa.com
 xn--abc-y61mg36b0os1qh.com
 xn--abs--e68pp97i14g.com
+xn--ao-dl9if25a.com
+xn--ao-j74i651f8gf.com
+xn--ao-y81j.com
 xn--asdf-3w0r.com
 xn--asdf-3w0r.net
 xn--asdf-3w0rw6u13n.com
 xn--atm-2i9m948g.site
 xn--audi-e94r15a126a75u.com
 xn--audi-el1q682atplu0mx40a.com
+xn--b02bz3lba33iuin73aea270g.com
 xn--bb0b15egtehtquqebpc94f8v5a.com
 xn--bb0b33k92fltc66t.com
 xn--bb0b33k92fltc66t.net
@@ -704,6 +712,7 @@ xn--h49aq82allt.com
 xn--h49ar5h12yuje7xl.com
 xn--h49au41abqai7k9yan04a7ms.com
 xn--h49ax9yh9e3mbo9eetge2a79w.site
+xn--h50b74tufu9s63fo9d.com
 xn--h62b25i9oa51v71j9ve.com
 xn--hc0b180a3ji0nl.com
 xn--hg3bkn83ju7i71l.com
@@ -803,6 +812,8 @@ xn--hq1bm8jtxcowe7sb26qrow.com
 xn--hq1bm8jtxcowe7sb26qrow.net
 xn--hq1bn4emm44d7pu72ajtlu4x.com
 xn--hq1bn4emm44d7pu72ajtlu4x.net
+xn--hq1bn4ep0c0wd92g7zlrvvloe.com
+xn--hq1bn4ep0c0wd92g7zlrvvloe.net
 xn--hq1bn4ep0czwdb3ggzl5a611kbvl.com
 xn--hq1bn4ep0czwdb3ggzl5a611kbvl.net
 xn--hq1bo4edyck02bqua.site
@@ -822,6 +833,7 @@ xn--hq1bx4fp5bf5kt5g53b6a440u7sc.net
 xn--hq1bx9mc6d9tap20as9o3gb.net
 xn--hq1bxyi9ifxh7zfomcexbu57c.com
 xn--hq1bxyi9ilvc66t.com
+xn--hs0by0efzhhd6xe6j9xii8dba0936a86a.com
 xn--hs0by0egtib2c80t.com
 xn--hu1b80mwna975a.com
 xn--hu1b80mwnae9m7piinc.com
@@ -971,10 +983,12 @@ xn--o80b27i3wj2weoxbjwdfvbg2t.com
 xn--o80b27i3wjzyd93b4uffsbg2t.com
 xn--o80b27i69npibp5en0j.net
 xn--o80b27i85eitm9xcm0jba.com
+xn--o80b27i95eoop8vfz2m.com
 xn--o80b27i97fgzkb0cn0j.com
 xn--o80b27i9zbow2a8qfsri.com
 xn--o80b27imm44d698anog.com
 xn--o80b27inqnvlbb2gn4i.com
+xn--o80b27io0eqpb72xitak0j5mq36a.com
 xn--o80b299a0ubd5b8vk.net
 xn--o80b299a0ubd5b8vk.site
 xn--o80b32rbqau13b8qff7f.com
@@ -1213,6 +1227,9 @@ xn--oi2bskh1c79m9yan04a7ms.com
 xn--oi2bskh1c79m9yan04a7ms.net
 xn--oi2bskh1ce0e.com
 xn--oi2bskn2df5k9yan04a7ms.com
+xn--oi2bt7h28d3qbp2p7xgslr.com
+xn--oi2bt7h2td9tap20a7jqs5d.net
+xn--oi2bt7hv9ta099c.com
 xn--oi2bw4qe3a08m73fxxb.com
 xn--oi2bw4qe3ag1gq7d7xiz6k.net
 xn--oi2bx1p9oa44mq1d4wujfb.net
@@ -1224,6 +1241,7 @@ xn--oi2by2hnweu7i65g.com
 xn--oi2by2hnweu7i65g.net
 xn--oi2by2hs6r.com
 xn--oi2by2hsf811b8pi.com
+xn--oi2by2htf517g.com
 xn--oi3b27f9o51v7tjv5e.com
 xn--oi3ba246a9tap20a7jq.com
 xn--ok0b06q0obky3c.com
@@ -1253,6 +1271,7 @@ xn--om2bo5n9oao1moxbjwd743azjc.net
 xn--om2bo5n9oas3mb3d77u.com
 xn--om2bq8f7a958e.com
 xn--om2bq8f8tj4kma.com
+xn--om2bq8fj1eca31o91qea270g.com
 xn--om2bq8fl1e3pb31ge5f75i.com
 xn--om2bq8fl6d9tay7neqf7yw.com
 xn--om2bq8fl6d9tay7neqf7yw.net
@@ -1319,6 +1338,7 @@ xn--tl3b060b.com
 xn--tl3b06i91btw4a.com
 xn--tl3b06ih6bp4m.com
 xn--tl3b06o.com
+xn--tl3b11f.com
 xn--tl3b53q.com
 xn--tl3b53q.net
 xn--tl3b53qbpia.com
