@@ -1,11 +1,12 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-28 01:57 (한국 시간)
+# 만든 시각: 2026-12-29 05:47 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1549
+# 개수: 1579
 1wincasinoguide.kr
 1x-casino-slots.kr
+akuntotosite.id
 anonymous-casino.co.kr
 baccarat-kr.co.kr
 baccarat-sites.co.kr
@@ -155,6 +156,7 @@ xn--16-js1iq56c2lm.com
 xn--16-w81jk4njnj.com
 xn--16-w81jt1l8t2a.com
 xn--18-4y0jt1utvb53fpoi7vj.com
+xn--19-q35iq0x91ij4bn0gw7i7rk.com
 xn--1xbet-fh5v98ag18a72w.com
 xn--2-dx2fg8jv3h.com
 xn--220b18fuvj3idu5fqsgsox.com
@@ -203,6 +205,7 @@ xn--220bv2fu5c71h4qf5ngtoh.com
 xn--220bv2fu5cvwgo4af62aukcn2b.com
 xn--220bx6b6y3a78ixkda.com
 xn--220bz2lp4d30fulf8obc1j.com
+xn--24-994jc39nya750ifa291h.com
 xn--24-9t1i84mz7ju7g2w8a.com
 xn--24-hd0jfsy05a72xokc.com
 xn--247-hy7mt18aj2bqzm71d7xm.com
@@ -359,6 +362,7 @@ xn--392bl5av0g8kz8ce2q71h.com
 xn--3e0br7hi0j2jxruc.com
 xn--3e0bs0f1t1aujesmk.com
 xn--3e0bs0f1t1aujesmk.net
+xn--3e0bu7ub5f3lbp2p9sfpnbe9m.com
 xn--3h3bij69itphrlqt7a.com
 xn--3h3bm9fei5k07u25cmsy0nb4t.com
 xn--3h3bm9fei5k07u25cmsy0nb4t.net
@@ -600,6 +604,7 @@ xn--aa-y81jr1l9yan04a7ms.com
 xn--abc-jl1n064brfa.com
 xn--abc-y61mg36b0os1qh.com
 xn--abs--e68pp97i14g.com
+xn--ai-g31ii76b59r7fm.com
 xn--ao-dl9if25a.com
 xn--ao-j74i651f8gf.com
 xn--ao-y81j.com
@@ -730,6 +735,8 @@ xn--hq1b05ipoa09e2wrz1b.com
 xn--hq1b05ipoa43e96h7olrvv.com
 xn--hq1b05ipoa43e96h7olrvv.net
 xn--hq1b05ipoa82s8sg1ucw07ajla.com
+xn--hq1b05ipoaokz8x7jkrvv6hc.com
+xn--hq1b05ipoaokz8x7jkrvv6hc.net
 xn--hq1b30gixbewdb3h7olrvv.com
 xn--hq1b30gixbewdb3h7olrvv.net
 xn--hq1b30gixbl6kblak7w64cuu9a.com
@@ -930,6 +937,7 @@ xn--mi3b67f9o38a81k5zd71zd1c.com
 xn--mi3br6a3zd9ta62uknc743a.com
 xn--mk1bo0zgsfvsgxtda.com
 xn--mk1br1l4wseqca16k.com
+xn--mk1bt2kb7g3lbp2p7xgu3c52d.com
 xn--mp2b00fxrg3a546a38d.com
 xn--mp2b63e2zf36a60rnsl.com
 xn--mp2b70q.city
@@ -1013,6 +1021,9 @@ xn--o80b41uwpcltbd5nztd14kzzi.com
 xn--o80b454aq2eumf89c.com
 xn--o80b54rbmezmec0ft7a1ysnwe.com
 xn--o80b54rumhite81g1wd.com
+xn--o80b64r2nra.com
+xn--o80b64r9le3obp2p7xg.com
+xn--o80b64r9xd9tap20a7jq.net
 xn--o80b65lh3gbrj80f6zi.com
 xn--o80b65lh3gbrj80f6zi.net
 xn--o80b65li6oune.net
@@ -1038,6 +1049,7 @@ xn--o80b910a2ydl0b6xen0js3h.com
 xn--o80b968aflbkm28gn0j51a.com
 xn--o80b96rx3dt5grvdnrjn3h0rb.com
 xn--o80b9ug9ugyjcqenoi.com
+xn--o80ba314dnqcb6q2qg1yiexb.com
 xn--o80ba71x8xgb8wnog.com
 xn--o80bj54ayvbh2g81gxth.com
 xn--o80bk2tckkuvedmg.com
@@ -1075,6 +1087,7 @@ xn--o80bo9a340bpgb82l.com
 xn--o80bo9m3wgm0eb6dt7a1ys.site
 xn--o80bo9m3wgu2h71an0sfti.com
 xn--o80bo9moqkh2d87gsri.com
+xn--o80bo9mvvav55b8qf61k.com
 xn--o80bo9mvxkvsd8rh.site
 xn--o80bp01adheyqd8yh.com
 xn--o80bp01adheyqd8yh.net
@@ -1082,6 +1095,8 @@ xn--o80bp20a4ygu3e89c.site
 xn--o80bp20a5saz4u71an0suje.site
 xn--o80bp7b95iesj89f2a891b6pixpd.com
 xn--o80bp7b95iesj89f2a891b6pixpd.net
+xn--o80bp7b95if0b94j73krvv.com
+xn--o80bp7b95if0b94j73krvv.net
 xn--o80bp7b95ifqh7kcg5k7az63b65icxdc4t.com
 xn--o80bp7b95ifqh7kcg5k7az63b65icxdc4t.net
 xn--o80bp7b95izrd8qh2pjy6dg7l.com
@@ -1092,6 +1107,8 @@ xn--o80bp7be4g3pb74q7jkx3dg7lcpm.com
 xn--o80bp7be4g3pb74q7jkx3dg7lcpm.net
 xn--o80bp8pdmgrth67c4ue.com
 xn--o80bp9m01nurecyj.com
+xn--o80bp9m11bbvh9yaf7npphd7nqxj.com
+xn--o80bp9m11bhsu65at9o.com
 xn--o80bq1n9nc4vu8qfg5g.com
 xn--o80bq7bg6nsvm8vf.com
 xn--o80bq93a1scnsbc6en0j.com
@@ -1284,6 +1301,11 @@ xn--oy2b25ch51aa.com
 xn--oy2b25co4f3pbp2p7xg.com
 xn--oy2b25co5e9tap20a7jq.net
 xn--oy2b25th9ia03w.com
+xn--oy2b2r52m9tap20a7jq65b.com
+xn--oy2b2r52m9tap20a7jq65b.net
+xn--oy2b2r72cmv0c.com
+xn--oy2b2ri56ca054b.com
+xn--oy2b2rm9n3mbp2p7xg61o.com
 xn--oy2b3jw6zm7j82d.com
 xn--oy2ba736c9tap20advoba99s.com
 xn--oy2bj1c9zf9tag8litgyym42i.com
@@ -1378,6 +1400,7 @@ xn--tl3b69e9or5jcsf7rt.net
 xn--tl3b69eb9efpcq8w.com
 xn--tl3b69eb9efpcq8w.net
 xn--tl3b69edpn2krwdi5x.com
+xn--tl3b69efsev9bbv0a.com
 xn--tl3b69eg9u.com
 xn--tl3b69eg9unlb.com
 xn--tl3b69emwep0s.com
@@ -1542,6 +1565,13 @@ xn--xy1b23g3rh9tap20a7jq.com
 xn--z-ex2f.com
 xn--z-ex2f77ju7i.com
 xn--z-ex2f77ju7i.net
+xn--zb0b91k92fp0a84a57qjomu4x.com
+xn--zb0b91k92fp0a84a57qjomu4x.net
+xn--zb0bu8fi8j1ya631cnug.com
+xn--zb0by3yusaht.com
+xn--zb0by3yusao2m9yan04a7ms.net
+xn--zb0by3yusas28da.com
+xn--zb0by3yusav3otwbe2q71h.com
 xn--zbet-e94r15a126a75u.com
 xn--zbet-e94r15a126a75u.net
 xn--zbet-el1q682atplu0mx40a.com
