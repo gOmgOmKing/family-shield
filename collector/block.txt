@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2026-12-30 02:56 (한국 시간)
+# 만든 시각: 2026-12-31 06:30 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1603
+# 개수: 1609
 1wincasinoguide.kr
 1x-casino-slots.kr
 akuntotosite.id
@@ -485,6 +485,7 @@ xn--9g4boml8k58bs4sekc.com
 xn--9g4bomm4kupc78u.com
 xn--9g4bomm4kupc78utsd.com
 xn--9g4bomm4kuua70dzuup9e.com
+xn--9g4bomo0j2m18gdtsa045b.com
 xn--9g4bomo6ah2fba198b7yw.com
 xn--9g4bomp1hpse7ur1nd.com
 xn--9g4bomp1hvva98bizd743a.net
@@ -637,6 +638,7 @@ xn--bb0bn31aqtdv3h.com
 xn--bb0bw4m8vgo5i.com
 xn--bb0bw4monk9tas4rqvd71z8hc.net
 xn--bh3bz3hba33iuin73aea270g.com
+xn--bj0bm0r5ndqe.com
 xn--bj0bv9dgti3sj5mhkncfvbg2t.com
 xn--bj0bv9dgtit9pcwcn0j.com
 xn--bk1ba128h9tap20a7jq.com
@@ -1359,6 +1361,7 @@ xn--pk3bl5o9ip99aa.net
 xn--pk3bm5ge3ad3f9om1k7zj.com
 xn--pq1br1nl3d9tap20a7jq.com
 xn--pq1bx0hprza254b.com
+xn--py2bi9cn1e9tap20axilxuf.com
 xn--qn1b018a9rheif.com
 xn--qn1b42j19h3wc7xp2wbfzofye.com
 xn--qn1b520aulc92bg58a.com
@@ -1383,6 +1386,7 @@ xn--tl3b06i91btw4a.com
 xn--tl3b06ih6bp4m.com
 xn--tl3b06o.com
 xn--tl3b11f.com
+xn--tl3b11f2mu9v.com
 xn--tl3b53q.com
 xn--tl3b53q.net
 xn--tl3b53qbpia.com
@@ -1404,6 +1408,7 @@ xn--tl3b69e7tbn8gctukgc.com
 xn--tl3b69e7xja069j.net
 xn--tl3b69e7zhoylbjb.com
 xn--tl3b69e9o30lrte7nu.net
+xn--tl3b69e9o31r1tb7z6a.com
 xn--tl3b69e9o32qc4bs7a374b.com
 xn--tl3b69e9o33sc6ae57awxb.com
 xn--tl3b69e9o38a81k5zd71zd1c.net
@@ -1547,6 +1552,7 @@ xn--toc-y61mh58gn5f.com
 xn--v01b67owrc3tbp2p7xgs1n.net
 xn--v31br7s9oa42qb4br2nbzj.com
 xn--v42b29ighrmj13a7jq.com
+xn--v52b19jba37ko9eexhea270g.net
 xn--v52b19jh8ekzb.ink
 xn--v52ba188b9tap20a7jq.com
 xn--v52bk1bf47a.com
