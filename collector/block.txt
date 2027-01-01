@@ -1,9 +1,9 @@
 # 토토 후보 차단 목록 — 자동 생성, 손으로 고치지 마세요
 # collector/차단스위치.txt 에서 '켜기' 로 한 분류의 후보만 들어갑니다. 설명: collector/README.md
 # 출처: HaGeZi 새 도메인 목록(GPL-3.0, 원자료 Stamus Labs)에서 이름만 보고 고른 후보
-# 만든 시각: 2027-01-01 02:52 (한국 시간)
+# 만든 시각: 2027-01-02 03:10 (한국 시간)
 # 켠 분류: 한글도박어, 한글주소안내, 로마자토토어, 번호돌림, .kr도박어
-# 개수: 1609
+# 개수: 1683
 1wincasinoguide.kr
 1x-casino-slots.kr
 akuntotosite.id
@@ -165,6 +165,7 @@ xn--220b21kbxe3vfulfqsg.com
 xn--220b23o2wgj2dn5a2zj.com
 xn--220b32rh5ernbqxfqwhlmg.com
 xn--220b50x9pc85avygqph8su.com
+xn--220b50x9pcj3enufmtp7gc.com
 xn--220b58ldmdy4gulf91e4vb.com
 xn--220b58lv7h85avyg2rdjten8u.com
 xn--220b85u42a69fu5fjxdopd.com
@@ -197,6 +198,7 @@ xn--220bno040clrao5a18at7hg7l.com
 xn--220bo9mvoh85avygvtcx6f.com
 xn--220bp2k25d91gu6eqsg.com
 xn--220bp2k2njjzdr6aq1i8r0a.com
+xn--220bq2kpwe.com
 xn--220bt2qb2eszav0lpqddi01i9u5a.com
 xn--220bu3cwzmd1i.com
 xn--220bu3cwzmd1iowb18a.com
@@ -320,10 +322,14 @@ xn--2o2ba744a37e9yan04a7ms.com
 xn--2o2bk3fn8d9ta27mk1f71v.com
 xn--2o2bk3fn8d9tae8lktgy4o4qg.net
 xn--2o2bk3fz1dv1g.com
+xn--2q1bl7q2yc3sbm4fy1g7xifkl.com
 xn--2q1bm4i2sh3lbo9esjg3s7vjsre.com
 xn--2q1bn6i62gymaz8ce2q71h.com
 xn--2q1bp1r9rc3sbm4fy1g7xim3l.net
+xn--2q1bv3xe3ak2ebiy7o75itlk.com
+xn--2q1bv3xe3ak2ebscpwe7xk83g.com
 xn--2q1bv3xe3ak2ec7f7xh.com
+xn--2q1bv3xe3ak2ec7f7xhuzkng.com
 xn--2q1bw0w9oa39jcnfbployh.com
 xn--2s2b21n12aqa439e7xgu1l.site
 xn--2s2b25p9lma29u.com
@@ -349,6 +355,7 @@ xn--365--e68pt84fgydba054h8yl.com
 xn--365-jl1nr1vgwhupk.com
 xn--365-vo7mt9d54guwwn1y.com
 xn--365api-2k9y.com
+xn--369ar62a0nd3qbm8mymb72p.com
 xn--369au00b9oan7ec0j75r.com
 xn--38-j74i148am1pnug.com
 xn--38-w81jg4n8vk.com
@@ -403,6 +410,7 @@ xn--82-j74i651f8gf.com
 xn--82-j74i844c8xit7a1ys.com
 xn--88-cb5j07bm2h56e51ac8t.com
 xn--88-j74ix69d91dxj14z.com
+xn--88-jz8iz2ac0ly2tl8l.com
 xn--88-oj9iqcy86dlpg.com
 xn--88-q35i57t7mj.shop
 xn--88-xn6iy0t7wis9hfmcs4fcp4a.com
@@ -436,6 +444,10 @@ xn--939au0gjym3ze8vk.com
 xn--939au0gx8lwse9yan04a7ms.com
 xn--950b52ttxgdpc.com
 xn--950b7f267cihe81g0ue.com
+xn--950b7f34oo8u8lf.com
+xn--950b93j2nj3kbp2p7xg.com
+xn--950b93j2vi9tap20a7jq.net
+xn--950b93jvvya.com
 xn--950ba4wk17f8gfrmbba.com
 xn--989ardn93co4f78d.com
 xn--9b6ba260bg6f.com
@@ -444,6 +456,9 @@ xn--9g4b1f5jp5qesa06efvzr5c.com
 xn--9g4bnmb217c7tcda238k97f.com
 xn--9g4bnmb727eca088goyh.site
 xn--9g4bnmb727eca289g9uh.com
+xn--9g4bnmb727eca863i26f.com
+xn--9g4bom06g6xe6zlphf.com
+xn--9g4bom06g6xe6zlphf.net
 xn--9g4bom11h8re7xi9ri.com
 xn--9g4bom11h8re7xi9ri.net
 xn--9g4bom57ao7m74oglc.net
@@ -535,6 +550,8 @@ xn--9l4ba33hy8mca238dgvf.com
 xn--9l4ba33hy8mca238dnqf.com
 xn--9l4ba33hy8mca238dnrp.com
 xn--9l4bb05f02nv7ay20aiwd9g.com
+xn--9l4bb203afzcv7ak0v.net
+xn--9l4bb411cea78ida.com
 xn--9l4bb431at7cv7al0v.com
 xn--9l4bb683a9zbpwal4be30c.com
 xn--9m1b37iu3cnub.com
@@ -612,8 +629,13 @@ xn--abc-jl1n064brfa.com
 xn--abc-y61mg36b0os1qh.com
 xn--abs--e68pp97i14g.com
 xn--ai-g31ii76b59r7fm.com
+xn--ao-4d5ka.com
+xn--ao-cv4jswp20a7jq.com
+xn--ao-cv4jswp20a7jq.net
 xn--ao-dl9if25a.com
 xn--ao-j74i651f8gf.com
+xn--ao-xn6iy0t7wi7jkrvv.com
+xn--ao-xn6iy0t7wi7jkrvv.net
 xn--ao-y81j.com
 xn--asdf-3w0r.com
 xn--asdf-3w0r.net
@@ -635,6 +657,23 @@ xn--bb0bn31al7cuzy.net
 xn--bb0bn31an7c9tap20a7jq.net
 xn--bb0bn31ap8hxd.net
 xn--bb0bn31aqtdv3h.com
+xn--bb0bo0gn8c8z0auea52k1ul.com
+xn--bb0bo0gn8cf5qczkn0g53j.com
+xn--bb0bo0gn8cf5qczkn0g53j.net
+xn--bb0bo0gn8ch53a8lf.net
+xn--bb0bo0gn8ch53a8lfj9ea.com
+xn--bb0bo0gn8ci5q7ykn0gc4j.com
+xn--bb0bo0gn8ci5q7ykn0gc4j.net
+xn--bb0bo0gn8ci5q9yan04aejbg2tcpm.com
+xn--bb0bo0gn8ci5q9yan04aejbg2tcpm.net
+xn--bb0bo0gn8ci5r85it7a1ys.net
+xn--bb0bo0gn8cm5rj2h3rc15l.net
+xn--bb0bo0gn8co3ki3qnug.com
+xn--bb0bo0gn8cwzq9hizqd14kzzi.com
+xn--bb0bo0go4b75ac6o0qkjtlmneu7mcnn.com
+xn--bb0bo0go4b75ac6o0qkjtlmneu7mcnn.net
+xn--bb0bo0go4b75ac6oyjvyudg7l.com
+xn--bb0bo0go4b75ac6oyjvyudg7l.net
 xn--bb0bw4m8vgo5i.com
 xn--bb0bw4monk9tas4rqvd71z8hc.net
 xn--bh3bz3hba33iuin73aea270g.com
@@ -720,6 +759,7 @@ xn--h49a03k8unh6mx9ca.com
 xn--h49a68l9xffqhwzioitf8d.com
 xn--h49al52ea729b.com
 xn--h49ao02be3a08m73ftsp.com
+xn--h49ao02be3ay4lcuat7ruzkng.com
 xn--h49ap70b9oa51v74ntsd.com
 xn--h49aq82allt.com
 xn--h49ar5h12yuje7xl.com
@@ -819,6 +859,8 @@ xn--hq1bm8jm2fn7bjzfba37zur1b.com
 xn--hq1bm8jm2fuzej0aba37zur1b.com
 xn--hq1bm8jm2fw9edycovp9lj.com
 xn--hq1bm8jm2fw9edycovp9lj.net
+xn--hq1bm8jm2fy3es5c80t31f.com
+xn--hq1bm8jm2fy3es5c80t31f.net
 xn--hq1bm8jmrd97c70cg5g4qa98fi05afzg.com
 xn--hq1bm8jryfff783ahpoo5e.com
 xn--hq1bm8jryfff783ahpoo5e.net
@@ -847,6 +889,8 @@ xn--hq1btuk1kfxhwzioit0lc.com
 xn--hq1btuk1kfxhwzioit0lc.net
 xn--hq1bx4fp5bcud41hkpid7cuu9a.com
 xn--hq1bx4fp5bcud41hkpid7cuu9a.net
+xn--hq1bx4fp5bf5k8oguzck5z7re.com
+xn--hq1bx4fp5bf5k8oguzck5z7re.net
 xn--hq1bx4fp5bf5kt5g53b6a440u7sc.com
 xn--hq1bx4fp5bf5kt5g53b6a440u7sc.net
 xn--hq1bx9mc6d9tap20as9o3gb.net
@@ -981,6 +1025,7 @@ xn--o39an5b76dv4j81emocuzmpwqu4j.com
 xn--o39an5bf2pfc1xg3j4wb19z.com
 xn--o39an5bf2pglc97b75npokxld.site
 xn--o39an5bfzg9vg85ei1ag85i.com
+xn--o39ap3o8yc32l9yan04a7ms.com
 xn--o39as03antdu7i79q.com
 xn--o39as5ycyb3wh8vk.com
 xn--o39as7h42a0yd5v0aklis7dg7l.com
@@ -988,10 +1033,12 @@ xn--o39at7h7vlpkm8vf1oh.com
 xn--o39ax53cy9ga.com
 xn--o79a991al8h.com
 xn--o79aw2futc9twumeqsglus.com
+xn--o80b01op7fu9h71an0suje.net
 xn--o80b03nbzb32x8qff5g.com
 xn--o80b03nw8bbyu8qff5g.com
 xn--o80b05mqeq9icuxnug.com
 xn--o80b06s7tiflcca433e.com
+xn--o80b06slqknuh.com
 xn--o80b081a4xa14lrwa37e68hj7c.com
 xn--o80b081a70ehyb8vk09o.com
 xn--o80b081a70ehyb8vkqve.com
@@ -999,6 +1046,7 @@ xn--o80b081a70ehyb8vks5m.com
 xn--o80b081aqne8raj1entl71a.com
 xn--o80b081as8cixcszcntl.com
 xn--o80b081av2ce7csxcntl.com
+xn--o80b098azhdu1f7tc.com
 xn--o80b12ezzcv91a8lf.shop
 xn--o80b12ezzcv91a8lf.site
 xn--o80b14lo0iv7g8jg1mi.com
@@ -1027,6 +1075,7 @@ xn--o80b41a23mizr8qf.com
 xn--o80b41a23mizr8qf.net
 xn--o80b41a23mjti8tjt7a1ys.com
 xn--o80b41a23mjti8tjt7a1ys.net
+xn--o80b41a23mjzh71ln0gc4j.com
 xn--o80b41ai41cuje7te.com
 xn--o80b41u38czm820at7a1ys.net
 xn--o80b41u3tc9ta2q994aekbg2tcpm.com
@@ -1070,12 +1119,14 @@ xn--o80b910a2ydl0b6xen0js3h.com
 xn--o80b968aflbkm28gn0j51a.com
 xn--o80b96rx3dt5grvdnrjn3h0rb.com
 xn--o80b9ug9ugyjcqenoi.com
+xn--o80ba067pba331de9e.com
 xn--o80ba314dnqcb6q2qg1yiexb.com
 xn--o80ba71x8xgb8wnog.com
 xn--o80bj54ayvbh2g81gxth.com
 xn--o80bk2tckkuvedmg.com
 xn--o80bk3rboa665agkbp5c16ndpj.com
 xn--o80bl24bhuapw85o.com
+xn--o80bl47b1rfcaa.com
 xn--o80bl47baa331d.com
 xn--o80bl47bgkd5xd.com
 xn--o80bl47bgkd9rf.net
@@ -1087,6 +1138,7 @@ xn--o80bl47bgkdunl.com
 xn--o80bl6jwtflrdcson6g.com
 xn--o80bl6jwtflrdcson6g.net
 xn--o80bl8j77m6hbb6en0jrnm.com
+xn--o80bl8j9xmo2d87gsxe.com
 xn--o80bl8jo7dxpn9xcn0jsnm.com
 xn--o80bl8jo9mhnd8rh.com
 xn--o80bl8jo9mhnd8rh.net
@@ -1121,6 +1173,8 @@ xn--o80bp7b95if0b94j73krvv.com
 xn--o80bp7b95if0b94j73krvv.net
 xn--o80bp7b95ifqh7kcg5k7az63b65icxdc4t.com
 xn--o80bp7b95ifqh7kcg5k7az63b65icxdc4t.net
+xn--o80bp7b95ifqhwzi8pdgzsqge.com
+xn--o80bp7b95ifqhwzi8pdgzsqge.net
 xn--o80bp7b95izrd8qh2pjy6dg7l.com
 xn--o80bp7b95izrd8qh2pjy6dg7l.net
 xn--o80bp7b95izrdbsfe0b7zrmreu7mcnn.com
@@ -1155,6 +1209,7 @@ xn--o80bt8vgtat8w91cn0j.com
 xn--o80bu1t1qebqi8jgyzd.com
 xn--o80bu34ah5eu7e8tg.com
 xn--o80bu99a99ah2d81iull.com
+xn--o80bu99ahhaj0cb6en0j.com
 xn--o80bu99anb53hbyen0jtni.site
 xn--o80bu99ao0cu6f85a.com
 xn--o80bv8r3td7rl80fn8ck6h.com
@@ -1211,6 +1266,8 @@ xn--o80bz50a7ugu3ejwgt8a.com
 xn--o80bz50a9oa38a85hkyfepbg2tcpm.com
 xn--o80bz50a9oa38a85mkpcevb69mxpdc4s.com
 xn--o80bz50a9oa38a85mkpcevb69mxpdc4s.net
+xn--o80bz50a9oa51v61au95axud.com
+xn--o80bz50a9oa51v61au95axud.net
 xn--o80bz50a9oan8nc8cs7a1ysc6k4pb.com
 xn--o80bz6s0mi3uc85hm0g.com
 xn--o80bz6s56hba478an4i.com
@@ -1249,6 +1306,7 @@ xn--ob0bo9fzvsoid8ucbsd1ym.com
 xn--ob0bq1tw9ht7e.com
 xn--ob0br1tw9hjoh.com
 xn--ob0bz8zboaw3r12fhxbs58a.com
+xn--oh5b19opyba.com
 xn--oi2b171a3qfgrf6ob.com
 xn--oi2b30g3ukftic6d.com
 xn--oi2b30gbygng034cw8d.com
@@ -1295,6 +1353,7 @@ xn--ok0bm0vglfjmggg89f.com
 xn--ok0bm0vglfjmggg89f.net
 xn--ok0bt1ctxrb2eulfb2aw7ai1bjxh436a.com
 xn--ok0bt1cu7yjqd67ct2c.com
+xn--om2b23w15i1haa.com
 xn--om2b33bp1cb10b.com
 xn--om2bi2xp2aw7ya563c.com
 xn--om2bj9fr0ex8gpwau38c.com
@@ -1303,8 +1362,11 @@ xn--om2bk9fn0e0vfb3d.com
 xn--om2bk9fn0e0vfb3d.net
 xn--om2bk9fn5d9taj3pste7xx.com
 xn--om2bk9fr1j6jbd30b.com
+xn--om2bk9ftrjbrm.com
 xn--om2bo3xh0ia.com
 xn--om2bo3xh0ia.net
+xn--om2bo5n9oa46kb2erwph8d.com
+xn--om2bo5n9oa46kb2erwph8d.net
 xn--om2bo5n9oao1moxbjwd743azjc.com
 xn--om2bo5n9oao1moxbjwd743azjc.net
 xn--om2bo5n9oas3mb3d77u.com
@@ -1356,6 +1418,7 @@ xn--p22b98by2plhjd9b.site
 xn--p22bl7box1awmd.site
 xn--p22bz9rhqam3bb13a.site
 xn--p49al7tolbz22ca.com
+xn--pe5bl5r32aa.com
 xn--pk3bl5o9ip99aa.com
 xn--pk3bl5o9ip99aa.net
 xn--pk3bm5ge3ad3f9om1k7zj.com
@@ -1366,6 +1429,7 @@ xn--qn1b018a9rheif.com
 xn--qn1b42j19h3wc7xp2wbfzofye.com
 xn--qn1b520aulc92bg58a.com
 xn--qn1b520avsd1uigpk.com
+xn--qn1b64jo7hvupb4f.com
 xn--qn1b77g1tfpofbv3a.com
 xn--qn1bq1f6rqpibb6mrqb716a.com
 xn--qn1bt49a2wdc3l.com
@@ -1433,6 +1497,7 @@ xn--tl3b69eg9unlb.com
 xn--tl3b69emwep0s.com
 xn--tl3b69et6eozlbsf.com
 xn--tl3b69etuel7r5va.com
+xn--tl3b70nyqj.com
 xn--tl3b70o.com
 xn--tl3b747a5od.com
 xn--tl3b78u.net
@@ -1441,6 +1506,7 @@ xn--tl3b86ix1btw4a.com
 xn--tl3br0i.com
 xn--tl3br0ndpm.com
 xn--tl3br0ndpm.net
+xn--tl3br0ohhj0c.com
 xn--tl3br2a83g10dcm424c.com
 xn--tl3br2i16cnsb.com
 xn--tl3br2i1wdoyauem55f.com
@@ -1509,6 +1575,7 @@ xn--tl3bs6e28gxll6kb.com
 xn--tl3bs6e70gqku49b.com
 xn--tl3bs6efybn2gd2ao80cike.com
 xn--tl3bs6eiuf0ubruj21c.com
+xn--tl3bs83a.com
 xn--tl3bsex5wqwe.com
 xn--tl3bsy143c.com
 xn--tl3bt2a78c9tap20a7jq.com
@@ -1558,6 +1625,12 @@ xn--v52ba188b9tap20a7jq.com
 xn--v52bk1bf47a.com
 xn--v52bk1bn2gu7i79k.com
 xn--v52bo7i7oac278betgea232t.com
+xn--v69a02l9xffqh7yi2a047nxwf.com
+xn--v69a02l9xffqh7yi2a047nxwf.net
+xn--v69a852c8rgxzaa.com
+xn--v69aj10b9oa32qc4byuuq9e.com
+xn--v69aj10b9oa32qc4byuuq9e.net
+xn--v69ak22a66h8tj.com
 xn--v69al9gc7ld4j9zcn0j.net
 xn--v69ar73azpc9ta82uinc743a.com
 xn--v92b29i42ama439ed1exnc.net
@@ -1587,6 +1660,7 @@ xn--w-dx2ft0i9tap20a7jq.com
 xn--w80bj6sp8a08s9hm.com
 xn--w80bj6st3ah9uca660m.com
 xn--wh1br5qn2d3pbm2h56e7qj.com
+xn--wi2bm7i3wd3rbm9hrye7zj.com
 xn--wk0bp76a7oac110dcueea232t.com
 xn--wl2b75iizccyya.com
 xn--wl2b75iizccyya.net
